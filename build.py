@@ -36,7 +36,7 @@ STATE = os.path.join(BASE, "state.json")
 # 中国无夏令时，固定 +8 就绝对准确，且不依赖 tzdata
 TZ = timezone(timedelta(hours=8))
 
-CAL_NAME = "我的日程"
+CAL_NAME = "A股事件日历"
 UID_DOMAIN = "calendar.local"      # UID 后缀，仅作唯一性标识，不必是真实域名
 CANCELLED_KEEP_DAYS = 30
 
@@ -161,9 +161,16 @@ def load_events(path):
             allday = True
         if allday:
             start = start.replace(hour=0, minute=0, second=0, microsecond=0)
-            end = (end or start).replace(hour=0, minute=0, second=0, microsecond=0)
-            if end <= start:
+            if end is None:
                 end = start + timedelta(days=1)
+            else:
+                end = end.replace(hour=0, minute=0, second=0, microsecond=0)
+                if end <= start:
+                    end = start + timedelta(days=1)
+                else:
+                    # 「结束」按含尾理解：填 2/5 到 2/13 就是放到 2/13，
+                    # ICS 的 DTEND 是开区间，所以要再 +1 天
+                    end = end + timedelta(days=1)
         else:
             start = start.replace(microsecond=0)
             end = end or start + timedelta(hours=1)

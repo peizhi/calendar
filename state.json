@@ -1,157 +1,2514 @@
 {
- "cc5501ed3d2a7f9b@calendar.local": {
-  "seq": 1,
-  "fingerprint": "c2b0c4fc08473150087add7ba7725d10",
+ "13dd91a33a2688bf@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2bf41e8501ea454168b35072af465a40",
   "snapshot": {
-   "uid": "cc5501ed3d2a7f9b@calendar.local",
-   "title": "家庭会议",
-   "start": "2026-12-21T20:00:00",
-   "end": "2026-12-21T21:00:00",
-   "loc": "家里",
-   "desc": "讨论下周安排",
+   "uid": "13dd91a33a2688bf@calendar.local",
+   "title": "LPR 报价（12月）",
+   "start": "2026-12-21T09:15:00",
+   "end": "2026-12-21T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15公布1年期/5年期以上LPR。降息直接利好地产、券商。",
    "allday": false,
    "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
- "2f589e6abfd88682@calendar.local": {
-  "seq": 1,
-  "fingerprint": "9e05527aa47fd64b5b97186846a0a4f1",
+ "44993a98b2f2ecf9@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7ffbd8f22b712421ab26d0ed573ffb90",
   "snapshot": {
-   "uid": "2f589e6abfd88682@calendar.local",
-   "title": "测试数据",
-   "start": "2026-12-25T00:00:00",
-   "end": "2026-12-26T00:00:00",
-   "loc": "学校礼堂",
-   "desc": "",
-   "allday": true,
+   "uid": "44993a98b2f2ecf9@calendar.local",
+   "title": "PMI 公布（12月）",
+   "start": "2026-12-31T09:30:00",
+   "end": "2026-12-31T10:00:00",
+   "loc": "国家统计局",
+   "desc": "制造业/非制造业PMI，50为荣枯线。月初第一个重磅数据。",
+   "allday": false,
    "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
- "95b94c8c835fb6e8@calendar.local": {
-  "seq": 1,
-  "fingerprint": "493eb1fb96010bffd3f1a47b85f4160b",
+ "c8d43ff8794c8bf5@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a0a14c62c6fa56222d811cf10bb8e1b0",
   "snapshot": {
-   "uid": "95b94c8c835fb6e8@calendar.local",
-   "title": "元旦",
+   "uid": "c8d43ff8794c8bf5@calendar.local",
+   "title": "元旦休市（1/1-1/3）",
    "start": "2027-01-01T00:00:00",
-   "end": "2027-01-02T00:00:00",
+   "end": "2027-01-04T00:00:00",
    "loc": "",
-   "desc": "",
+   "desc": "A股休市3天，1/4（周一）恢复交易。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
- "92f5e7a0aa67ddc3@calendar.local": {
-  "seq": 1,
-  "fingerprint": "81d63d154cf3197b8cc2f2d668eab970",
+ "fa30186ba13ac5fa@calendar.local": {
+  "seq": 0,
+  "fingerprint": "968f7d83cb6388e56313a3d6ad99bd84",
   "snapshot": {
-   "uid": "92f5e7a0aa67ddc3@calendar.local",
-   "title": "体检打算",
-   "start": "2026-12-28T08:30:00",
-   "end": "2026-12-30T11:00:00",
-   "loc": "市一医院",
-   "desc": "空腹",
+   "uid": "fa30186ba13ac5fa@calendar.local",
+   "title": "CES 2027 消费电子展开幕",
+   "start": "2027-01-06T09:00:00",
+   "end": "2027-01-06T10:00:00",
+   "loc": "拉斯维加斯",
+   "desc": "展期 1/6-1/9。全球最大消费电子展，AI硬件、机器人、智能驾驶新品集中发布。",
    "allday": false,
    "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
- "9f1a6644d78983ca@calendar.local": {
-  "seq": 1,
-  "fingerprint": "20ca7188f3c9b00d8ae0f5a233302adf",
+ "09baa65f47f0b487@calendar.local": {
+  "seq": 0,
+  "fingerprint": "814dea8d151273bac6ad537fac5edaf9",
   "snapshot": {
-   "uid": "9f1a6644d78983ca@calendar.local",
-   "title": "是的发生的",
-   "start": "2026-12-31T00:00:00",
-   "end": "2027-01-05T00:00:00",
-   "loc": "广州",
-   "desc": "nothing",
-   "allday": true,
+   "uid": "09baa65f47f0b487@calendar.local",
+   "title": "美国非农就业（12月数据）",
+   "start": "2027-01-08T21:30:00",
+   "end": "2027-01-08T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
    "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
- "E001@calendar.local": {
-  "seq": 1,
-  "fingerprint": "64220d1fce20b482c9c8f7479b04d3cf",
+ "2cbc3e9e3d81913c@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1fe0241f86871500920fca675763977d",
   "snapshot": {
-   "uid": "E001@calendar.local",
-   "title": "家庭会议",
-   "start": "2026-12-21T20:00:00",
-   "end": "2026-12-21T21:00:00",
-   "loc": "家里",
-   "desc": "讨论下周安排",
+   "uid": "2cbc3e9e3d81913c@calendar.local",
+   "title": "CPI/PPI 公布（12月数据）（预测）",
+   "start": "2027-01-11T09:30:00",
+   "end": "2027-01-11T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
    "allday": false,
+   "status": "CONFIRMED",
    "cancelled": false
   },
-  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
+  "cancelled_at": null
  },
- "E002@calendar.local": {
-  "seq": 2,
-  "fingerprint": "1c1e7707baacb7b83c7091f756f24fba",
+ "6e18954c662f3384@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9dbc94a039a6dd8fe6ab7fad7cf51415",
   "snapshot": {
-   "uid": "E002@calendar.local",
-   "title": "测试数据",
-   "start": "2026-12-25T00:00:00",
-   "end": "2026-12-26T00:00:00",
-   "loc": "学校礼堂",
-   "desc": "",
-   "allday": true,
+   "uid": "6e18954c662f3384@calendar.local",
+   "title": "社融/M2 公布（12月数据）（预测）",
+   "start": "2027-01-12T16:00:00",
+   "end": "2027-01-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
    "cancelled": false
   },
-  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
+  "cancelled_at": null
  },
- "E003@calendar.local": {
-  "seq": 1,
-  "fingerprint": "ab034abcb50966d1e7235d6120e067c0",
+ "384fd66a4a91f166@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7cad2d44d29e84ac741097b53ebc73c7",
   "snapshot": {
-   "uid": "E003@calendar.local",
-   "title": "元旦",
-   "start": "2027-01-01T00:00:00",
-   "end": "2027-01-02T00:00:00",
+   "uid": "384fd66a4a91f166@calendar.local",
+   "title": "美国 CPI（12月数据）（预测）",
+   "start": "2027-01-13T21:30:00",
+   "end": "2027-01-13T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a15f5b4505e54d32@calendar.local": {
+  "seq": 0,
+  "fingerprint": "e6c9efc0e63ff1637739d5d1dbbb51ac",
+  "snapshot": {
+   "uid": "a15f5b4505e54d32@calendar.local",
+   "title": "台积电 Q4 财报说明会（预测）",
+   "start": "2027-01-14T14:00:00",
+   "end": "2027-01-14T15:30:00",
+   "loc": "台北",
+   "desc": "全球半导体景气度最直接的验证，关注先进制程与AI需求指引。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "1078fcd3fe72cdf5@calendar.local": {
+  "seq": 0,
+  "fingerprint": "61a30ef64ef77305e59d0025e6cca8c9",
+  "snapshot": {
+   "uid": "1078fcd3fe72cdf5@calendar.local",
+   "title": "证监会系统工作会议（预测）",
+   "start": "2027-01-15T09:00:00",
+   "end": "2027-01-15T11:00:00",
+   "loc": "北京",
+   "desc": "年初定调全年监管方向，关注IPO节奏、退市、中长期资金入市表述。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ca40bf38a00b36ac@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d085f6bec24da669dd51274015cc06ee",
+  "snapshot": {
+   "uid": "ca40bf38a00b36ac@calendar.local",
+   "title": "股指期货交割日（1月）",
+   "start": "2027-01-15T14:30:00",
+   "end": "2027-01-15T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "9c48707cb94bd4ab@calendar.local": {
+  "seq": 0,
+  "fingerprint": "3e367aa52b93de8caf07b70b7b21cfd2",
+  "snapshot": {
+   "uid": "9c48707cb94bd4ab@calendar.local",
+   "title": "2026 全年 GDP 公布（预测）",
+   "start": "2027-01-18T10:00:00",
+   "end": "2027-01-18T11:00:00",
+   "loc": "国家统计局",
+   "desc": "全年经济成绩单，同时公布12月工业增加值、社零、固投。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "93a1a32bbc0751e4@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b4b89efcb2c8812ce41350f63168f4d0",
+  "snapshot": {
+   "uid": "93a1a32bbc0751e4@calendar.local",
+   "title": "LPR 报价（1月）",
+   "start": "2027-01-20T09:15:00",
+   "end": "2027-01-20T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6c169016f80e5241@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2c7563de9d02b4e8853ced16a1934ce4",
+  "snapshot": {
+   "uid": "6c169016f80e5241@calendar.local",
+   "title": "美联储 FOMC 决议（1月）",
+   "start": "2027-01-27T08:00:00",
+   "end": "2027-01-27T09:00:00",
+   "loc": "华盛顿",
+   "desc": "会议 1/26-27，北京时间公布日凌晨约3点发布决议。影响全球风险资产。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "8184fd7f41c0ad86@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2c54876a2b4e440bcab4a80a91e482e8",
+  "snapshot": {
+   "uid": "8184fd7f41c0ad86@calendar.local",
+   "title": "ETF 期权到期日（1月）",
+   "start": "2027-01-27T14:30:00",
+   "end": "2027-01-27T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a2fc35cc8bfc02da@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ec858a95e2779699bcd2e29d4e8a11e9",
+  "snapshot": {
+   "uid": "a2fc35cc8bfc02da@calendar.local",
+   "title": "PMI 公布（1月）",
+   "start": "2027-01-29T09:30:00",
+   "end": "2027-01-29T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "089072918e1f50d6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "cf4a828367774153aecc63aa78e9506d",
+  "snapshot": {
+   "uid": "089072918e1f50d6@calendar.local",
+   "title": "年报业绩预告截止日",
+   "start": "2027-01-31T00:00:00",
+   "end": "2027-02-01T00:00:00",
    "loc": "",
-   "desc": "",
+   "desc": "净利润为负、扭亏、变动超50%的公司必须在此前预告。1月底雷最多。",
    "allday": true,
+   "status": "CONFIRMED",
    "cancelled": false
   },
-  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
+  "cancelled_at": null
  },
- "E004@calendar.local": {
-  "seq": 2,
-  "fingerprint": "bada4a5e00f68cda28afa023acafbb40",
+ "2a8c0ccaff0c92e8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "96b0bd3067d28baeea59556c67073350",
   "snapshot": {
-   "uid": "E004@calendar.local",
-   "title": "体检打算",
-   "start": "2026-12-28T08:30:00",
-   "end": "2026-12-30T11:00:00",
-   "loc": "市一医院",
-   "desc": "空腹",
+   "uid": "2a8c0ccaff0c92e8@calendar.local",
+   "title": "春节休市（2/5-2/13）",
+   "start": "2027-02-05T00:00:00",
+   "end": "2027-02-14T00:00:00",
+   "loc": "",
+   "desc": "A股休市9天，2/14（周日）调休上班，2/15（周一）恢复交易。节前最后交易日为2/4。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "abc98833e139d39e@calendar.local": {
+  "seq": 0,
+  "fingerprint": "3f7cce6bb26851fc0b754a0c9c78e414",
+  "snapshot": {
+   "uid": "abc98833e139d39e@calendar.local",
+   "title": "美国非农就业（1月数据）",
+   "start": "2027-02-05T21:30:00",
+   "end": "2027-02-05T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
    "allday": false,
+   "status": "CONFIRMED",
    "cancelled": false
   },
-  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
+  "cancelled_at": null
  },
- "E005@calendar.local": {
-  "seq": 1,
-  "fingerprint": "00c625acf3567d680980067e9d610e05",
+ "f0d15cf8e0fd16c3@calendar.local": {
+  "seq": 0,
+  "fingerprint": "459fc3d0ac62af66c4f439074b0b99eb",
   "snapshot": {
-   "uid": "E005@calendar.local",
-   "title": "是的发生的",
-   "start": "2026-12-31T00:00:00",
-   "end": "2027-01-05T00:00:00",
-   "loc": "广州",
-   "desc": "nothing",
-   "allday": true,
+   "uid": "f0d15cf8e0fd16c3@calendar.local",
+   "title": "CPI/PPI 公布（1月数据）（预测）",
+   "start": "2027-02-09T09:30:00",
+   "end": "2027-02-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
    "cancelled": false
   },
-  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
+  "cancelled_at": null
+ },
+ "f3229861d6273cc9@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7de7b8a30d029e74521ceabea764a723",
+  "snapshot": {
+   "uid": "f3229861d6273cc9@calendar.local",
+   "title": "社融/M2 公布（1月数据）（预测）",
+   "start": "2027-02-12T16:00:00",
+   "end": "2027-02-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f0b76bdbaac849de@calendar.local": {
+  "seq": 0,
+  "fingerprint": "094bbcd7b24ab627f455f58e93085e49",
+  "snapshot": {
+   "uid": "f0b76bdbaac849de@calendar.local",
+   "title": "中央一号文件发布（预测）",
+   "start": "2027-02-15T09:00:00",
+   "end": "2027-02-15T10:00:00",
+   "loc": "北京",
+   "desc": "聚焦三农，种业、农机、乡村振兴主题催化。通常2月中下旬发布。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f96a3bc15e5c3df6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ffcbd36492b7374cc76580538e0bcb97",
+  "snapshot": {
+   "uid": "f96a3bc15e5c3df6@calendar.local",
+   "title": "美国 CPI（1月数据）（预测）",
+   "start": "2027-02-15T21:30:00",
+   "end": "2027-02-15T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ba3d13b69a4ebda9@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ba508a96ec0aae238b7d2ac6aefc7dc1",
+  "snapshot": {
+   "uid": "ba3d13b69a4ebda9@calendar.local",
+   "title": "股指期货交割日（2月）",
+   "start": "2027-02-19T14:30:00",
+   "end": "2027-02-19T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "0c658400b6d68b04@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7424f7be2c31d81b958ae60c8f04783a",
+  "snapshot": {
+   "uid": "0c658400b6d68b04@calendar.local",
+   "title": "LPR 报价（2月）",
+   "start": "2027-02-22T09:15:00",
+   "end": "2027-02-22T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "4681c98c2285050a@calendar.local": {
+  "seq": 0,
+  "fingerprint": "889db3f433e47afb92398964ea407a4d",
+  "snapshot": {
+   "uid": "4681c98c2285050a@calendar.local",
+   "title": "英伟达 FY27Q4 财报（预测）",
+   "start": "2027-02-24T08:00:00",
+   "end": "2027-02-24T09:00:00",
+   "loc": "美国",
+   "desc": "美东2/23盘后发布，北京时间2/24凌晨。全球AI算力风向标。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a30b7a661dd1a9b9@calendar.local": {
+  "seq": 0,
+  "fingerprint": "c2c07c2b342a1a90ead76ee76fa3eaa7",
+  "snapshot": {
+   "uid": "a30b7a661dd1a9b9@calendar.local",
+   "title": "ETF 期权到期日（2月）",
+   "start": "2027-02-24T14:30:00",
+   "end": "2027-02-24T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a8af1bcef0261737@calendar.local": {
+  "seq": 0,
+  "fingerprint": "693a1d1f2f0308bca5dd3091949954de",
+  "snapshot": {
+   "uid": "a8af1bcef0261737@calendar.local",
+   "title": "PMI 公布（2月）",
+   "start": "2027-02-26T09:30:00",
+   "end": "2027-02-26T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "fadf33eb030fbf33@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ddfc2246c25709dda57fad584cc57a6d",
+  "snapshot": {
+   "uid": "fadf33eb030fbf33@calendar.local",
+   "title": "MSCI 季度调整生效（2月）",
+   "start": "2027-02-26T15:00:00",
+   "end": "2027-02-26T15:30:00",
+   "loc": "MSCI",
+   "desc": "2月末收盘生效，尾盘被动资金异动。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "0f7f71b87993453b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9c3493c758d12867b0e0e33ed0c65648",
+  "snapshot": {
+   "uid": "0f7f71b87993453b@calendar.local",
+   "title": "全国政协会议开幕",
+   "start": "2027-03-04T15:00:00",
+   "end": "2027-03-04T17:00:00",
+   "loc": "北京",
+   "desc": "两会前瞻，提案方向常有主题炒作。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e520a3431fb92866@calendar.local": {
+  "seq": 0,
+  "fingerprint": "8379e99df773e7ad256125454bd85c24",
+  "snapshot": {
+   "uid": "e520a3431fb92866@calendar.local",
+   "title": "全国人大会议开幕（政府工作报告）",
+   "start": "2027-03-05T09:00:00",
+   "end": "2027-03-05T12:00:00",
+   "loc": "北京",
+   "desc": "政府工作报告定GDP目标、赤字率、专项债规模。全年最重要政策锚。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c173bbea388aa088@calendar.local": {
+  "seq": 0,
+  "fingerprint": "25bf2b49596d454e5eedf36942695a51",
+  "snapshot": {
+   "uid": "c173bbea388aa088@calendar.local",
+   "title": "美国非农就业（2月数据）",
+   "start": "2027-03-05T21:30:00",
+   "end": "2027-03-05T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ac6ea7b59ab66c31@calendar.local": {
+  "seq": 0,
+  "fingerprint": "782302b43b8b1487fce94b5c40a75e9a",
+  "snapshot": {
+   "uid": "ac6ea7b59ab66c31@calendar.local",
+   "title": "CPI/PPI 公布（2月数据）（预测）",
+   "start": "2027-03-09T09:30:00",
+   "end": "2027-03-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "d1cacbdfc214db16@calendar.local": {
+  "seq": 0,
+  "fingerprint": "28442baf37be5611ba9ed74ad6ea58d8",
+  "snapshot": {
+   "uid": "d1cacbdfc214db16@calendar.local",
+   "title": "社融/M2 公布（2月数据）（预测）",
+   "start": "2027-03-12T16:00:00",
+   "end": "2027-03-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e93c2ffaa67b705b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "e0f6739bb4cc0a9afcab8a0db7f56e3a",
+  "snapshot": {
+   "uid": "e93c2ffaa67b705b@calendar.local",
+   "title": "美国 CPI（2月数据）（预测）",
+   "start": "2027-03-15T21:30:00",
+   "end": "2027-03-15T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a713585915825939@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1aa47e86fef848814c959b81b2fc0fd3",
+  "snapshot": {
+   "uid": "a713585915825939@calendar.local",
+   "title": "美联储 FOMC 决议（3月）",
+   "start": "2027-03-17T08:00:00",
+   "end": "2027-03-17T09:00:00",
+   "loc": "华盛顿",
+   "desc": "会议 3/16-17，北京时间公布日凌晨约3点发布决议。影响全球风险资产。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "25abe01fa243c9f2@calendar.local": {
+  "seq": 0,
+  "fingerprint": "8edf9ef87096757ab2576aa56abdf03d",
+  "snapshot": {
+   "uid": "25abe01fa243c9f2@calendar.local",
+   "title": "英伟达 GTC 2027 开幕（预测）",
+   "start": "2027-03-17T09:00:00",
+   "end": "2027-03-17T10:00:00",
+   "loc": "圣何塞",
+   "desc": "展期 3/17-3/20。英伟达年度技术大会，新一代GPU/架构发布，算力链最强催化。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c24e07df3e683819@calendar.local": {
+  "seq": 0,
+  "fingerprint": "6316138b5c362bb979ec8d4d25ac27ea",
+  "snapshot": {
+   "uid": "c24e07df3e683819@calendar.local",
+   "title": "SEMICON China 开幕（预测）",
+   "start": "2027-03-19T09:00:00",
+   "end": "2027-03-19T10:00:00",
+   "loc": "上海",
+   "desc": "展期 3/19-3/21。国内最大半导体设备/材料展，国产替代主题催化。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "4b5fdd4faf9b706a@calendar.local": {
+  "seq": 0,
+  "fingerprint": "70f6fbbae774ff8ac63d2baf995a4a83",
+  "snapshot": {
+   "uid": "4b5fdd4faf9b706a@calendar.local",
+   "title": "股指期货交割日（3月）",
+   "start": "2027-03-19T14:30:00",
+   "end": "2027-03-19T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "684c34175729ddeb@calendar.local": {
+  "seq": 0,
+  "fingerprint": "42169ad01735f5fcb6b2e3ac2a432667",
+  "snapshot": {
+   "uid": "684c34175729ddeb@calendar.local",
+   "title": "中国电动汽车百人会论坛（预测）",
+   "start": "2027-03-20T09:00:00",
+   "end": "2027-03-20T17:00:00",
+   "loc": "北京",
+   "desc": "会期约 3 天。新能源车政策风向标，通常3月底举办。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "176aaec1b4ed2a59@calendar.local": {
+  "seq": 0,
+  "fingerprint": "52d049193d24d580387f84fb65cd7c96",
+  "snapshot": {
+   "uid": "176aaec1b4ed2a59@calendar.local",
+   "title": "LPR 报价（3月）",
+   "start": "2027-03-22T09:15:00",
+   "end": "2027-03-22T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "0b5f4b607732e081@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9c1e70c270e41bb7ff441e07c75a8211",
+  "snapshot": {
+   "uid": "0b5f4b607732e081@calendar.local",
+   "title": "ETF 期权到期日（3月）",
+   "start": "2027-03-24T14:30:00",
+   "end": "2027-03-24T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f5519d1908ecf3c0@calendar.local": {
+  "seq": 0,
+  "fingerprint": "98e1bffe0a9b720a85c0d71545734d53",
+  "snapshot": {
+   "uid": "f5519d1908ecf3c0@calendar.local",
+   "title": "PMI 公布（3月）",
+   "start": "2027-03-31T09:30:00",
+   "end": "2027-03-31T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a97f5d97862d1f11@calendar.local": {
+  "seq": 0,
+  "fingerprint": "37a92a260165183c208b846485a1aad8",
+  "snapshot": {
+   "uid": "a97f5d97862d1f11@calendar.local",
+   "title": "美国非农就业（3月数据）",
+   "start": "2027-04-02T21:30:00",
+   "end": "2027-04-02T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "79d86957d2288c00@calendar.local": {
+  "seq": 0,
+  "fingerprint": "aa6b9c0e46b782d3405c515502d0e422",
+  "snapshot": {
+   "uid": "79d86957d2288c00@calendar.local",
+   "title": "清明休市（4/3-4/5）",
+   "start": "2027-04-03T00:00:00",
+   "end": "2027-04-06T00:00:00",
+   "loc": "",
+   "desc": "A股休市3天，4/6（周二）恢复交易。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "fc494ce906497783@calendar.local": {
+  "seq": 0,
+  "fingerprint": "cda09138a2dc0ef16819c97a202cd930",
+  "snapshot": {
+   "uid": "fc494ce906497783@calendar.local",
+   "title": "CPI/PPI 公布（3月数据）（预测）",
+   "start": "2027-04-09T09:30:00",
+   "end": "2027-04-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "7a4939dd2c989b0a@calendar.local": {
+  "seq": 0,
+  "fingerprint": "22cf6d7043eb83e30a898daff1b49cd5",
+  "snapshot": {
+   "uid": "7a4939dd2c989b0a@calendar.local",
+   "title": "社融/M2 公布（3月数据）（预测）",
+   "start": "2027-04-12T16:00:00",
+   "end": "2027-04-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e26a7bf3f2e25336@calendar.local": {
+  "seq": 0,
+  "fingerprint": "883a0ffc6c1850c3e6b1a2f9289ed82a",
+  "snapshot": {
+   "uid": "e26a7bf3f2e25336@calendar.local",
+   "title": "美国 CPI（3月数据）（预测）",
+   "start": "2027-04-13T21:30:00",
+   "end": "2027-04-13T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "8ccd1c0b019d5d5d@calendar.local": {
+  "seq": 0,
+  "fingerprint": "21a5b7a93403769f02afd2cff20ef744",
+  "snapshot": {
+   "uid": "8ccd1c0b019d5d5d@calendar.local",
+   "title": "广交会（春季）开幕",
+   "start": "2027-04-15T09:00:00",
+   "end": "2027-04-15T10:00:00",
+   "loc": "广州",
+   "desc": "展期 4/15-5/5，分三期。外贸景气度观察窗口。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "5020660f2262d897@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ee284632e39021a23578ff88ff485912",
+  "snapshot": {
+   "uid": "5020660f2262d897@calendar.local",
+   "title": "台积电 Q1 财报说明会（预测）",
+   "start": "2027-04-15T14:00:00",
+   "end": "2027-04-15T15:30:00",
+   "loc": "台北",
+   "desc": "全球半导体景气度最直接的验证，关注先进制程与AI需求指引。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "b750193e725d9862@calendar.local": {
+  "seq": 0,
+  "fingerprint": "4a3e7fbbd18bebb6520ac02f261bebce",
+  "snapshot": {
+   "uid": "b750193e725d9862@calendar.local",
+   "title": "一季度 GDP 公布（预测）",
+   "start": "2027-04-16T10:00:00",
+   "end": "2027-04-16T11:00:00",
+   "loc": "国家统计局",
+   "desc": "通常4月中旬，同时公布3月经济数据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e419a4dce5b0e666@calendar.local": {
+  "seq": 0,
+  "fingerprint": "c46241598b3a7464e1e16837e6e4234d",
+  "snapshot": {
+   "uid": "e419a4dce5b0e666@calendar.local",
+   "title": "股指期货交割日（4月）",
+   "start": "2027-04-16T14:30:00",
+   "end": "2027-04-16T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "2c3b496c69b7dbd5@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a896de60d93db3670d128883112e31ea",
+  "snapshot": {
+   "uid": "2c3b496c69b7dbd5@calendar.local",
+   "title": "LPR 报价（4月）",
+   "start": "2027-04-20T09:15:00",
+   "end": "2027-04-20T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "b1dfc2d3e0409cc6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "fe2b37ebccb96e9ac8c00acd53badf05",
+  "snapshot": {
+   "uid": "b1dfc2d3e0409cc6@calendar.local",
+   "title": "美联储 FOMC 决议（4月）",
+   "start": "2027-04-28T08:00:00",
+   "end": "2027-04-28T09:00:00",
+   "loc": "华盛顿",
+   "desc": "会议 4/27-28，北京时间公布日凌晨约3点发布决议。影响全球风险资产。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "590008a484048889@calendar.local": {
+  "seq": 0,
+  "fingerprint": "4721556349fa7b00edff26201ef97313",
+  "snapshot": {
+   "uid": "590008a484048889@calendar.local",
+   "title": "中央政治局会议（分析经济）",
+   "start": "2027-04-28T09:00:00",
+   "end": "2027-04-28T10:00:00",
+   "loc": "北京",
+   "desc": "4月底政治局会议定调下阶段政策，通常讨论经济形势。（日期为预测）",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "869ec8f00da2f88b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "37dda048c2c66ae4572e082f99064074",
+  "snapshot": {
+   "uid": "869ec8f00da2f88b@calendar.local",
+   "title": "ETF 期权到期日（4月）",
+   "start": "2027-04-28T14:30:00",
+   "end": "2027-04-28T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f31514b6d172e626@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b23d4fb6926489348c43c67e317eac20",
+  "snapshot": {
+   "uid": "f31514b6d172e626@calendar.local",
+   "title": "年报 + 一季报披露截止",
+   "start": "2027-04-30T00:00:00",
+   "end": "2027-05-01T00:00:00",
+   "loc": "",
+   "desc": "4月30日前必须披露完年报和一季报，最后一周雷最集中。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c8456e6f3283eaa1@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a74bb1884448ca4da84470e529a9cd91",
+  "snapshot": {
+   "uid": "c8456e6f3283eaa1@calendar.local",
+   "title": "PMI 公布（4月）",
+   "start": "2027-04-30T09:30:00",
+   "end": "2027-04-30T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "3aa4981a866153ae@calendar.local": {
+  "seq": 0,
+  "fingerprint": "94cc8e2e2dbc934320645ffef2534cd0",
+  "snapshot": {
+   "uid": "3aa4981a866153ae@calendar.local",
+   "title": "劳动节休市（5/1-5/5）",
+   "start": "2027-05-01T00:00:00",
+   "end": "2027-05-06T00:00:00",
+   "loc": "",
+   "desc": "A股休市5天，5/6（周四）恢复交易。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "68db9f6dac49812b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9b41771d45d3f3f47a7bd5a603a86e27",
+  "snapshot": {
+   "uid": "68db9f6dac49812b@calendar.local",
+   "title": "美国非农就业（4月数据）",
+   "start": "2027-05-07T21:30:00",
+   "end": "2027-05-07T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "2eabf1ea2ed9f6b8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "14e13002405cfd6aff9dc90cc9d1c882",
+  "snapshot": {
+   "uid": "2eabf1ea2ed9f6b8@calendar.local",
+   "title": "CPI/PPI 公布（4月数据）（预测）",
+   "start": "2027-05-10T09:30:00",
+   "end": "2027-05-10T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "64a951282a34a561@calendar.local": {
+  "seq": 0,
+  "fingerprint": "5e3e0236d728cb9d3f91cda3f380d576",
+  "snapshot": {
+   "uid": "64a951282a34a561@calendar.local",
+   "title": "社融/M2 公布（4月数据）（预测）",
+   "start": "2027-05-12T16:00:00",
+   "end": "2027-05-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c0fd012db04a8ddf@calendar.local": {
+  "seq": 0,
+  "fingerprint": "8e95b8dc399cc13389b83d8de9e6548c",
+  "snapshot": {
+   "uid": "c0fd012db04a8ddf@calendar.local",
+   "title": "美国 CPI（4月数据）（预测）",
+   "start": "2027-05-13T21:30:00",
+   "end": "2027-05-13T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e31c6d2e0c2dd7c7@calendar.local": {
+  "seq": 0,
+  "fingerprint": "799f218024425c8fc66a3cb31b2186fa",
+  "snapshot": {
+   "uid": "e31c6d2e0c2dd7c7@calendar.local",
+   "title": "LPR 报价（5月）",
+   "start": "2027-05-20T09:15:00",
+   "end": "2027-05-20T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "d52d5ca9b9394995@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9eb16f7768793fc14e4890371d8f542a",
+  "snapshot": {
+   "uid": "d52d5ca9b9394995@calendar.local",
+   "title": "股指期货交割日（5月）",
+   "start": "2027-05-21T14:30:00",
+   "end": "2027-05-21T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "43e4b8c51ca08434@calendar.local": {
+  "seq": 0,
+  "fingerprint": "6261d9bf7e478fb920cce0da7967c1fa",
+  "snapshot": {
+   "uid": "43e4b8c51ca08434@calendar.local",
+   "title": "英伟达 FY28Q1 财报（预测）",
+   "start": "2027-05-26T08:00:00",
+   "end": "2027-05-26T09:00:00",
+   "loc": "美国",
+   "desc": "美东5/25盘后，北京时间5/26凌晨。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c260d58c45d3be5b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7d24ebc6b5efb429e1a9fcd134da0369",
+  "snapshot": {
+   "uid": "c260d58c45d3be5b@calendar.local",
+   "title": "ETF 期权到期日（5月）",
+   "start": "2027-05-26T14:30:00",
+   "end": "2027-05-26T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "b828fa2f8d5510ef@calendar.local": {
+  "seq": 0,
+  "fingerprint": "c23216d3bd9cc405e92b893232c3c0d5",
+  "snapshot": {
+   "uid": "b828fa2f8d5510ef@calendar.local",
+   "title": "PMI 公布（5月）",
+   "start": "2027-05-31T09:30:00",
+   "end": "2027-05-31T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "75c7fcfd6093c680@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d3c9d11a5568bac348418a2505158622",
+  "snapshot": {
+   "uid": "75c7fcfd6093c680@calendar.local",
+   "title": "MSCI 季度调整生效（5月）",
+   "start": "2027-05-31T15:00:00",
+   "end": "2027-05-31T15:30:00",
+   "loc": "MSCI",
+   "desc": "5月末收盘生效。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "890a69b2f03d94aa@calendar.local": {
+  "seq": 0,
+  "fingerprint": "24d84d5462f38eb8283e2b82e1e28e6d",
+  "snapshot": {
+   "uid": "890a69b2f03d94aa@calendar.local",
+   "title": "SNEC 光伏展 开幕（预测）",
+   "start": "2027-06-03T09:00:00",
+   "end": "2027-06-03T10:00:00",
+   "loc": "上海",
+   "desc": "展期 6/3-6/5。全球最大光伏展，组件价格与新技术风向。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "4b98ccea7d29eced@calendar.local": {
+  "seq": 0,
+  "fingerprint": "455422178de1b92679bf7a7bb4a4652a",
+  "snapshot": {
+   "uid": "4b98ccea7d29eced@calendar.local",
+   "title": "美国非农就业（5月数据）",
+   "start": "2027-06-04T21:30:00",
+   "end": "2027-06-04T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a21e1c6e1f4bfee7@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a514c390db92340dd3aab6b9977bc69c",
+  "snapshot": {
+   "uid": "a21e1c6e1f4bfee7@calendar.local",
+   "title": "端午休市（6/9）",
+   "start": "2027-06-09T00:00:00",
+   "end": "2027-06-10T00:00:00",
+   "loc": "",
+   "desc": "A股休市1天，6/10（周四）恢复交易。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "9bde4c3e53977dac@calendar.local": {
+  "seq": 0,
+  "fingerprint": "24321cd4e0b48c2c5ce4bb1da61c6444",
+  "snapshot": {
+   "uid": "9bde4c3e53977dac@calendar.local",
+   "title": "美联储 FOMC 决议（6月）",
+   "start": "2027-06-09T08:00:00",
+   "end": "2027-06-09T09:00:00",
+   "loc": "华盛顿",
+   "desc": "会议 6/8-9，北京时间公布日凌晨约3点发布决议。影响全球风险资产。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "bcc674f72a05c66b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b7a70b9a0255289a0b717ce0d4e6a7ba",
+  "snapshot": {
+   "uid": "bcc674f72a05c66b@calendar.local",
+   "title": "CPI/PPI 公布（5月数据）（预测）",
+   "start": "2027-06-09T09:30:00",
+   "end": "2027-06-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "d554f91e5d46cadd@calendar.local": {
+  "seq": 0,
+  "fingerprint": "84a8ab860b21fa8a7bdb795b2fa1031e",
+  "snapshot": {
+   "uid": "d554f91e5d46cadd@calendar.local",
+   "title": "沪深300等指数样本调整生效",
+   "start": "2027-06-14T09:30:00",
+   "end": "2027-06-14T10:00:00",
+   "loc": "中证指数公司",
+   "desc": "沪深300、中证500、中证1000、上证50等6月调样，第二个周五后首个交易日生效。被动资金调仓。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "85732adc0389fee2@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b8044b6a53d2ef6c98c60a087facea2c",
+  "snapshot": {
+   "uid": "85732adc0389fee2@calendar.local",
+   "title": "社融/M2 公布（5月数据）（预测）",
+   "start": "2027-06-14T16:00:00",
+   "end": "2027-06-14T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6e9ff2ea465e394b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "908144229c97e41dd22bfe14517517ba",
+  "snapshot": {
+   "uid": "6e9ff2ea465e394b@calendar.local",
+   "title": "美国 CPI（5月数据）（预测）",
+   "start": "2027-06-14T21:30:00",
+   "end": "2027-06-14T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "adedd17a9a5ae69f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "864134d0ce9aae2786a45f8048e8292c",
+  "snapshot": {
+   "uid": "adedd17a9a5ae69f@calendar.local",
+   "title": "陆家嘴论坛（预测）",
+   "start": "2027-06-18T09:00:00",
+   "end": "2027-06-18T11:00:00",
+   "loc": "上海",
+   "desc": "金融监管高层集中发声，常有资本市场改革表态。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "9ddb7b5dea3383f8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "57a1429873f0410a73a9af0d04d39351",
+  "snapshot": {
+   "uid": "9ddb7b5dea3383f8@calendar.local",
+   "title": "股指期货交割日（6月）",
+   "start": "2027-06-18T14:30:00",
+   "end": "2027-06-18T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ac0d2f3ef12dfe67@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ef9c60b4cea24f441f2b29a5c9456ff0",
+  "snapshot": {
+   "uid": "ac0d2f3ef12dfe67@calendar.local",
+   "title": "LPR 报价（6月）",
+   "start": "2027-06-21T09:15:00",
+   "end": "2027-06-21T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "74419edeb3d599f1@calendar.local": {
+  "seq": 0,
+  "fingerprint": "45fec4d556db7ae77bcf26c83d052b31",
+  "snapshot": {
+   "uid": "74419edeb3d599f1@calendar.local",
+   "title": "ETF 期权到期日（6月）",
+   "start": "2027-06-23T14:30:00",
+   "end": "2027-06-23T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "7dcdc834004077e1@calendar.local": {
+  "seq": 0,
+  "fingerprint": "611fce9db586550975a389d51c190107",
+  "snapshot": {
+   "uid": "7dcdc834004077e1@calendar.local",
+   "title": "PMI 公布（6月）",
+   "start": "2027-06-30T09:30:00",
+   "end": "2027-06-30T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "d8044363039404aa@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f01d6acddd63bfef583b442399f82992",
+  "snapshot": {
+   "uid": "d8044363039404aa@calendar.local",
+   "title": "美国非农就业（6月数据）",
+   "start": "2027-07-02T21:30:00",
+   "end": "2027-07-02T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "70b9fe5d99a5066b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d6899754f79810ff15fd435ea0e1fe1d",
+  "snapshot": {
+   "uid": "70b9fe5d99a5066b@calendar.local",
+   "title": "CPI/PPI 公布（6月数据）（预测）",
+   "start": "2027-07-09T09:30:00",
+   "end": "2027-07-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "44f7b588669d098e@calendar.local": {
+  "seq": 0,
+  "fingerprint": "5e05f09b93c3872587194fca0d1ab427",
+  "snapshot": {
+   "uid": "44f7b588669d098e@calendar.local",
+   "title": "社融/M2 公布（6月数据）（预测）",
+   "start": "2027-07-12T16:00:00",
+   "end": "2027-07-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "97eb68476cbe96d6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "da67a536b7cbf0c7c335a892ba9eb2a4",
+  "snapshot": {
+   "uid": "97eb68476cbe96d6@calendar.local",
+   "title": "美国 CPI（6月数据）（预测）",
+   "start": "2027-07-13T21:30:00",
+   "end": "2027-07-13T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f095993d0c290937@calendar.local": {
+  "seq": 0,
+  "fingerprint": "bdc94edcfaf9ea492ad753fca2140712",
+  "snapshot": {
+   "uid": "f095993d0c290937@calendar.local",
+   "title": "二季度 GDP 公布（预测）",
+   "start": "2027-07-15T10:00:00",
+   "end": "2027-07-15T11:00:00",
+   "loc": "国家统计局",
+   "desc": "通常7月中旬。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "7ff2aa1ac68d5a42@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b255d63e3732f78557a8064252f33635",
+  "snapshot": {
+   "uid": "7ff2aa1ac68d5a42@calendar.local",
+   "title": "台积电 Q2 财报说明会（预测）",
+   "start": "2027-07-15T14:00:00",
+   "end": "2027-07-15T15:30:00",
+   "loc": "台北",
+   "desc": "全球半导体景气度最直接的验证，关注先进制程与AI需求指引。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6e2ba1da9cb4fd50@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1364721ef3703f7f77394c825727c64e",
+  "snapshot": {
+   "uid": "6e2ba1da9cb4fd50@calendar.local",
+   "title": "股指期货交割日（7月）",
+   "start": "2027-07-16T14:30:00",
+   "end": "2027-07-16T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ae635f8a3c7a345f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "0969afe2329302dd525fe401f1d0f239",
+  "snapshot": {
+   "uid": "ae635f8a3c7a345f@calendar.local",
+   "title": "LPR 报价（7月）",
+   "start": "2027-07-20T09:15:00",
+   "end": "2027-07-20T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6cda1f994465d2b8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9d40760b383c3837a85da6e9ec6a9de9",
+  "snapshot": {
+   "uid": "6cda1f994465d2b8@calendar.local",
+   "title": "世界人工智能大会 WAIC 开幕（预测）",
+   "start": "2027-07-22T09:00:00",
+   "end": "2027-07-22T10:00:00",
+   "loc": "上海",
+   "desc": "展期 7/22-7/25。国内AI最高规格会议，大模型、算力、机器人应用集中亮相。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c90dd24648f6ba1c@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f7772460e2af30b43fef114d570dab8e",
+  "snapshot": {
+   "uid": "c90dd24648f6ba1c@calendar.local",
+   "title": "美联储 FOMC 决议（7月）",
+   "start": "2027-07-28T08:00:00",
+   "end": "2027-07-28T09:00:00",
+   "loc": "华盛顿",
+   "desc": "会议 7/27-28，北京时间公布日凌晨约3点发布决议。影响全球风险资产。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "65e2b7a73d455079@calendar.local": {
+  "seq": 0,
+  "fingerprint": "74feaf26b6e14162c44fe1f39b146b85",
+  "snapshot": {
+   "uid": "65e2b7a73d455079@calendar.local",
+   "title": "中央政治局会议（分析经济）",
+   "start": "2027-07-28T09:00:00",
+   "end": "2027-07-28T10:00:00",
+   "loc": "北京",
+   "desc": "7月底政治局会议，定调下半年政策。（日期为预测）",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "bebe8161e74f8bc6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "6592a54d7c342ce18c6891763591ea5f",
+  "snapshot": {
+   "uid": "bebe8161e74f8bc6@calendar.local",
+   "title": "ETF 期权到期日（7月）",
+   "start": "2027-07-28T14:30:00",
+   "end": "2027-07-28T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "26e255c946baf954@calendar.local": {
+  "seq": 0,
+  "fingerprint": "8220712860a3c56be23f53b0a0daeb92",
+  "snapshot": {
+   "uid": "26e255c946baf954@calendar.local",
+   "title": "PMI 公布（7月）",
+   "start": "2027-07-30T09:30:00",
+   "end": "2027-07-30T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "28a18f9ade48a76b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "8acb58ae024317806a0794b318022807",
+  "snapshot": {
+   "uid": "28a18f9ade48a76b@calendar.local",
+   "title": "美国非农就业（7月数据）",
+   "start": "2027-08-06T21:30:00",
+   "end": "2027-08-06T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "faaf7e52c6d9f823@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d7a4fed9081bd4ffb630aeeeaa6fd3b0",
+  "snapshot": {
+   "uid": "faaf7e52c6d9f823@calendar.local",
+   "title": "CPI/PPI 公布（7月数据）（预测）",
+   "start": "2027-08-09T09:30:00",
+   "end": "2027-08-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "7f2994d0707c6a43@calendar.local": {
+  "seq": 0,
+  "fingerprint": "586ff276f92fc72083220c0f2c61a1d5",
+  "snapshot": {
+   "uid": "7f2994d0707c6a43@calendar.local",
+   "title": "社融/M2 公布（7月数据）（预测）",
+   "start": "2027-08-12T16:00:00",
+   "end": "2027-08-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "0c6e17454a011632@calendar.local": {
+  "seq": 0,
+  "fingerprint": "c8674c098bcfce5558569aafb0f22f1f",
+  "snapshot": {
+   "uid": "0c6e17454a011632@calendar.local",
+   "title": "美国 CPI（7月数据）（预测）",
+   "start": "2027-08-13T21:30:00",
+   "end": "2027-08-13T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "683866a7300c8c37@calendar.local": {
+  "seq": 0,
+  "fingerprint": "fc88d852a977a771eaad19bc737c24c1",
+  "snapshot": {
+   "uid": "683866a7300c8c37@calendar.local",
+   "title": "世界机器人大会 开幕（预测）",
+   "start": "2027-08-18T09:00:00",
+   "end": "2027-08-18T10:00:00",
+   "loc": "北京",
+   "desc": "展期 8/18-8/22。人形机器人产业链最重要展会，特斯拉 Optimus 进展常在此前后。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "46f0b5644f6d37f8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "69bb1fd547c1d668fbb18ec4a181e964",
+  "snapshot": {
+   "uid": "46f0b5644f6d37f8@calendar.local",
+   "title": "LPR 报价（8月）",
+   "start": "2027-08-20T09:15:00",
+   "end": "2027-08-20T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "4150dc476d7567b0@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1e48e542575b127d27ba334ca63affa9",
+  "snapshot": {
+   "uid": "4150dc476d7567b0@calendar.local",
+   "title": "股指期货交割日（8月）",
+   "start": "2027-08-20T14:30:00",
+   "end": "2027-08-20T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6d1c029169cf0875@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2b570555f679ce95ab8709ae693ec2e2",
+  "snapshot": {
+   "uid": "6d1c029169cf0875@calendar.local",
+   "title": "英伟达 FY28Q2 财报（预测）",
+   "start": "2027-08-25T08:00:00",
+   "end": "2027-08-25T09:00:00",
+   "loc": "美国",
+   "desc": "美东8/24盘后，北京时间8/25凌晨。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ede39a45339b9b1f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7127c2b8eb8d0402f5242025706d7328",
+  "snapshot": {
+   "uid": "ede39a45339b9b1f@calendar.local",
+   "title": "ETF 期权到期日（8月）",
+   "start": "2027-08-25T14:30:00",
+   "end": "2027-08-25T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "971cc5b911998261@calendar.local": {
+  "seq": 0,
+  "fingerprint": "968ab07eefb6a4b423689add97111c6c",
+  "snapshot": {
+   "uid": "971cc5b911998261@calendar.local",
+   "title": "半年报披露截止",
+   "start": "2027-08-31T00:00:00",
+   "end": "2027-09-01T00:00:00",
+   "loc": "",
+   "desc": "8月31日前披露完半年报。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f7740df6c50b5839@calendar.local": {
+  "seq": 0,
+  "fingerprint": "25b2884c561fb641314dd95220a5ea97",
+  "snapshot": {
+   "uid": "f7740df6c50b5839@calendar.local",
+   "title": "PMI 公布（8月）",
+   "start": "2027-08-31T09:30:00",
+   "end": "2027-08-31T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ae37b0b15aeeffbe@calendar.local": {
+  "seq": 0,
+  "fingerprint": "bf74e7219d4ad1ed4b0a8dcd010cd59e",
+  "snapshot": {
+   "uid": "ae37b0b15aeeffbe@calendar.local",
+   "title": "MSCI 季度调整生效（8月）",
+   "start": "2027-08-31T15:00:00",
+   "end": "2027-08-31T15:30:00",
+   "loc": "MSCI",
+   "desc": "8月末收盘生效。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "25b025e6f273b959@calendar.local": {
+  "seq": 0,
+  "fingerprint": "5e2bed3ce8b3dae1c5f18fa428853f7e",
+  "snapshot": {
+   "uid": "25b025e6f273b959@calendar.local",
+   "title": "服贸会 开幕（预测）",
+   "start": "2027-09-02T09:00:00",
+   "end": "2027-09-02T10:00:00",
+   "loc": "北京",
+   "desc": "展期 9/2-9/6。服务贸易展会，金融、数字服务开放政策常在此发布。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "61ab0a8c6b99c528@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7775eec1aeace81f50b97e12c88190a2",
+  "snapshot": {
+   "uid": "61ab0a8c6b99c528@calendar.local",
+   "title": "美国非农就业（8月数据）",
+   "start": "2027-09-03T21:30:00",
+   "end": "2027-09-03T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e4a29c6636062086@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1a97cdff5503153b1c362b2cb08adba5",
+  "snapshot": {
+   "uid": "e4a29c6636062086@calendar.local",
+   "title": "CPI/PPI 公布（8月数据）（预测）",
+   "start": "2027-09-09T09:30:00",
+   "end": "2027-09-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "4977e36cdfea359a@calendar.local": {
+  "seq": 0,
+  "fingerprint": "893320d0275bfab0f8a614c43fc1d331",
+  "snapshot": {
+   "uid": "4977e36cdfea359a@calendar.local",
+   "title": "苹果秋季发布会（预测）",
+   "start": "2027-09-10T09:00:00",
+   "end": "2027-09-10T11:00:00",
+   "loc": "库比蒂诺",
+   "desc": "通常9月上旬，iPhone新机发布，消费电子产业链催化。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "b8d3d852fe8e7004@calendar.local": {
+  "seq": 0,
+  "fingerprint": "191f297544b6091355df68696379f139",
+  "snapshot": {
+   "uid": "b8d3d852fe8e7004@calendar.local",
+   "title": "社融/M2 公布（8月数据）（预测）",
+   "start": "2027-09-13T16:00:00",
+   "end": "2027-09-13T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e25a4c67e06ac509@calendar.local": {
+  "seq": 0,
+  "fingerprint": "4c8ad15c025df4b3ac5252be50282691",
+  "snapshot": {
+   "uid": "e25a4c67e06ac509@calendar.local",
+   "title": "美国 CPI（8月数据）（预测）",
+   "start": "2027-09-13T21:30:00",
+   "end": "2027-09-13T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6ea3ee4c7a4b8989@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f600b3eb584aad76d9db1c5bdd72ea06",
+  "snapshot": {
+   "uid": "6ea3ee4c7a4b8989@calendar.local",
+   "title": "中秋休市（9/15）",
+   "start": "2027-09-15T00:00:00",
+   "end": "2027-09-16T00:00:00",
+   "loc": "",
+   "desc": "A股休市1天，9/16（周四）恢复交易。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "4100d91f73c6bf50@calendar.local": {
+  "seq": 0,
+  "fingerprint": "73cc46a0d20f9d81e67108eb4e244e7b",
+  "snapshot": {
+   "uid": "4100d91f73c6bf50@calendar.local",
+   "title": "美联储 FOMC 决议（9月）",
+   "start": "2027-09-15T08:00:00",
+   "end": "2027-09-15T09:00:00",
+   "loc": "华盛顿",
+   "desc": "会议 9/14-15，北京时间公布日凌晨约3点发布决议。影响全球风险资产。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "af759f264ec6242b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "16a819591ceb09d0ac58c22311d157dc",
+  "snapshot": {
+   "uid": "af759f264ec6242b@calendar.local",
+   "title": "股指期货交割日（9月）",
+   "start": "2027-09-17T14:30:00",
+   "end": "2027-09-17T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "b256536f79351ad9@calendar.local": {
+  "seq": 0,
+  "fingerprint": "07cb87176de3c4287cea3556a7862c4c",
+  "snapshot": {
+   "uid": "b256536f79351ad9@calendar.local",
+   "title": "LPR 报价（9月）",
+   "start": "2027-09-20T09:15:00",
+   "end": "2027-09-20T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "614969a5dc5ce38a@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d4d117c9fb7835966ec25e86b47e411b",
+  "snapshot": {
+   "uid": "614969a5dc5ce38a@calendar.local",
+   "title": "ETF 期权到期日（9月）",
+   "start": "2027-09-22T14:30:00",
+   "end": "2027-09-22T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "310543d9fbdf933b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "e3c75282706009020bf329f93379df7d",
+  "snapshot": {
+   "uid": "310543d9fbdf933b@calendar.local",
+   "title": "PMI 公布（9月）",
+   "start": "2027-09-30T09:30:00",
+   "end": "2027-09-30T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "790bcc84267b4d4e@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7c5675263532a8bcf7f50dd880fa2172",
+  "snapshot": {
+   "uid": "790bcc84267b4d4e@calendar.local",
+   "title": "国庆休市（10/1-10/7）",
+   "start": "2027-10-01T00:00:00",
+   "end": "2027-10-08T00:00:00",
+   "loc": "",
+   "desc": "A股休市7天，10/8（周五）恢复交易。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "20371548e8db782f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2b7f52a3caa197b4886c4e629a67001a",
+  "snapshot": {
+   "uid": "20371548e8db782f@calendar.local",
+   "title": "美国非农就业（9月数据）",
+   "start": "2027-10-01T21:30:00",
+   "end": "2027-10-01T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "5a943cd0577e8dd6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9316fc3f1f3465abc6faa685d86bf991",
+  "snapshot": {
+   "uid": "5a943cd0577e8dd6@calendar.local",
+   "title": "CPI/PPI 公布（9月数据）（预测）",
+   "start": "2027-10-11T09:30:00",
+   "end": "2027-10-11T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "b43f4e44480337ca@calendar.local": {
+  "seq": 0,
+  "fingerprint": "39b5686d39551731623a74c4d2404268",
+  "snapshot": {
+   "uid": "b43f4e44480337ca@calendar.local",
+   "title": "社融/M2 公布（9月数据）（预测）",
+   "start": "2027-10-12T16:00:00",
+   "end": "2027-10-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "09cca4d7ea5d697e@calendar.local": {
+  "seq": 0,
+  "fingerprint": "72d8dfc2a6d689e73f7f7ff20b2186e9",
+  "snapshot": {
+   "uid": "09cca4d7ea5d697e@calendar.local",
+   "title": "美国 CPI（9月数据）（预测）",
+   "start": "2027-10-13T21:30:00",
+   "end": "2027-10-13T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a7fc3c7238e00be8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "238eb1b7d4bf37b67087163df6144fb0",
+  "snapshot": {
+   "uid": "a7fc3c7238e00be8@calendar.local",
+   "title": "台积电 Q3 财报说明会（预测）",
+   "start": "2027-10-14T14:00:00",
+   "end": "2027-10-14T15:30:00",
+   "loc": "台北",
+   "desc": "全球半导体景气度最直接的验证，关注先进制程与AI需求指引。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "915850d15d2cf21b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "705d7548ab37519a897da53aa39f12a6",
+  "snapshot": {
+   "uid": "915850d15d2cf21b@calendar.local",
+   "title": "广交会（秋季）开幕",
+   "start": "2027-10-15T09:00:00",
+   "end": "2027-10-15T10:00:00",
+   "loc": "广州",
+   "desc": "展期 10/15-11/4，分三期。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "dc1b953eb43fff81@calendar.local": {
+  "seq": 0,
+  "fingerprint": "dcc8e93153b7c39f387758ae3f73db22",
+  "snapshot": {
+   "uid": "dc1b953eb43fff81@calendar.local",
+   "title": "股指期货交割日（10月）",
+   "start": "2027-10-15T14:30:00",
+   "end": "2027-10-15T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e149a251c5c1bac7@calendar.local": {
+  "seq": 0,
+  "fingerprint": "84373e22d4528823ddd5e6affeb76758",
+  "snapshot": {
+   "uid": "e149a251c5c1bac7@calendar.local",
+   "title": "三季度 GDP 公布（预测）",
+   "start": "2027-10-18T10:00:00",
+   "end": "2027-10-18T11:00:00",
+   "loc": "国家统计局",
+   "desc": "通常10月中旬。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "3f044db1fa06c380@calendar.local": {
+  "seq": 0,
+  "fingerprint": "55449572d1615d605e8a3d77bf147e94",
+  "snapshot": {
+   "uid": "3f044db1fa06c380@calendar.local",
+   "title": "金融街论坛（预测）",
+   "start": "2027-10-20T09:00:00",
+   "end": "2027-10-20T11:00:00",
+   "loc": "北京",
+   "desc": "央行、证监会、金融监管总局发声窗口。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "41be800aa00ffe31@calendar.local": {
+  "seq": 0,
+  "fingerprint": "149f3f6730ecb9d9526ce06f5d99f0f1",
+  "snapshot": {
+   "uid": "41be800aa00ffe31@calendar.local",
+   "title": "LPR 报价（10月）",
+   "start": "2027-10-20T09:15:00",
+   "end": "2027-10-20T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "daec7ed54111853d@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f72c06936a7e01e42b188b202a58d828",
+  "snapshot": {
+   "uid": "daec7ed54111853d@calendar.local",
+   "title": "FOMC 会议（10/26-27，不投票）",
+   "start": "2027-10-26T09:00:00",
+   "end": "2027-10-27T17:00:00",
+   "loc": "华盛顿",
+   "desc": "本次会议不投票、不发布政策声明，专门讨论货币政策战略。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c4b2be9036ff485f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "44a387c59231b884b7b3b166230e5651",
+  "snapshot": {
+   "uid": "c4b2be9036ff485f@calendar.local",
+   "title": "ETF 期权到期日（10月）",
+   "start": "2027-10-27T14:30:00",
+   "end": "2027-10-27T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "1c3224e22cbd3a38@calendar.local": {
+  "seq": 0,
+  "fingerprint": "72b6e7fbb9724f25ff2873c89b7bb12a",
+  "snapshot": {
+   "uid": "1c3224e22cbd3a38@calendar.local",
+   "title": "PMI 公布（10月）",
+   "start": "2027-10-29T09:30:00",
+   "end": "2027-10-29T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "2e305ff233f6d55d@calendar.local": {
+  "seq": 0,
+  "fingerprint": "5cfe0ef786a8e8a3438b520c35ddb517",
+  "snapshot": {
+   "uid": "2e305ff233f6d55d@calendar.local",
+   "title": "三季报披露截止",
+   "start": "2027-10-31T00:00:00",
+   "end": "2027-11-01T00:00:00",
+   "loc": "",
+   "desc": "10月31日前披露完三季报。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "7194dec4849d58d0@calendar.local": {
+  "seq": 0,
+  "fingerprint": "cbb459a9dcedcb2a5c6352deb0c04303",
+  "snapshot": {
+   "uid": "7194dec4849d58d0@calendar.local",
+   "title": "中国国际进口博览会 开幕",
+   "start": "2027-11-05T09:00:00",
+   "end": "2027-11-05T10:00:00",
+   "loc": "上海",
+   "desc": "展期 11/5-11/10。进博会，开放政策与新签订单。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6e04ceafc795b348@calendar.local": {
+  "seq": 0,
+  "fingerprint": "729f93942cdf14527c1f3932e032e17d",
+  "snapshot": {
+   "uid": "6e04ceafc795b348@calendar.local",
+   "title": "美国非农就业（10月数据）",
+   "start": "2027-11-05T21:30:00",
+   "end": "2027-11-05T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "55922bbdabb3ce98@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d62a2fd603d8ee6e8c8580400ba96820",
+  "snapshot": {
+   "uid": "55922bbdabb3ce98@calendar.local",
+   "title": "CPI/PPI 公布（10月数据）（预测）",
+   "start": "2027-11-09T09:30:00",
+   "end": "2027-11-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "271999c42191a727@calendar.local": {
+  "seq": 0,
+  "fingerprint": "fd90f6d7bf718060de498f0746714564",
+  "snapshot": {
+   "uid": "271999c42191a727@calendar.local",
+   "title": "社融/M2 公布（10月数据）（预测）",
+   "start": "2027-11-12T16:00:00",
+   "end": "2027-11-12T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "2b61e584082df627@calendar.local": {
+  "seq": 0,
+  "fingerprint": "0b75c2a754f87092a86201a7e9def1ca",
+  "snapshot": {
+   "uid": "2b61e584082df627@calendar.local",
+   "title": "美国 CPI（10月数据）（预测）",
+   "start": "2027-11-15T21:30:00",
+   "end": "2027-11-15T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "b794ab11ed72be6f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "41c699dc221316ff7fb50345a30974e9",
+  "snapshot": {
+   "uid": "b794ab11ed72be6f@calendar.local",
+   "title": "英伟达 FY28Q3 财报（预测）",
+   "start": "2027-11-16T08:00:00",
+   "end": "2027-11-16T09:00:00",
+   "loc": "美国",
+   "desc": "美东11/15盘后，北京时间11/16凌晨。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "edf3a73dbcb8bd01@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2acb09c09dd1aa3b0f45f516559eb3f5",
+  "snapshot": {
+   "uid": "edf3a73dbcb8bd01@calendar.local",
+   "title": "美联储 FOMC 决议（11月）",
+   "start": "2027-11-17T08:00:00",
+   "end": "2027-11-17T09:00:00",
+   "loc": "华盛顿",
+   "desc": "会议 11/16-17，北京时间公布日凌晨约3点发布决议。影响全球风险资产。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "3d7a498283a97b09@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2acffbb7d62dfac28c0bc9866e9c384f",
+  "snapshot": {
+   "uid": "3d7a498283a97b09@calendar.local",
+   "title": "股指期货交割日（11月）",
+   "start": "2027-11-19T14:30:00",
+   "end": "2027-11-19T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "112c5fba5f0fff68@calendar.local": {
+  "seq": 0,
+  "fingerprint": "3bd4720257cf1e1db53e854f7b85c1f1",
+  "snapshot": {
+   "uid": "112c5fba5f0fff68@calendar.local",
+   "title": "LPR 报价（11月）",
+   "start": "2027-11-22T09:15:00",
+   "end": "2027-11-22T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f24716c9bec96acd@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b33c516f64679d8630e9d0baa025cf58",
+  "snapshot": {
+   "uid": "f24716c9bec96acd@calendar.local",
+   "title": "ETF 期权到期日（11月）",
+   "start": "2027-11-24T14:30:00",
+   "end": "2027-11-24T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c5d6f988ce7f526e@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f287f3b65bd1471b0ee19340f5a2c795",
+  "snapshot": {
+   "uid": "c5d6f988ce7f526e@calendar.local",
+   "title": "PMI 公布（11月）",
+   "start": "2027-11-30T09:30:00",
+   "end": "2027-11-30T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "47bc07b1ec3151e7@calendar.local": {
+  "seq": 0,
+  "fingerprint": "6420e549fadb31f5dd69142d74ce0e1e",
+  "snapshot": {
+   "uid": "47bc07b1ec3151e7@calendar.local",
+   "title": "MSCI 季度调整生效（11月）",
+   "start": "2027-11-30T15:00:00",
+   "end": "2027-11-30T15:30:00",
+   "loc": "MSCI",
+   "desc": "11月末收盘生效。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f68d435364015117@calendar.local": {
+  "seq": 0,
+  "fingerprint": "70578f861b0d6feeb66078c6976ae565",
+  "snapshot": {
+   "uid": "f68d435364015117@calendar.local",
+   "title": "美国非农就业（11月数据）",
+   "start": "2027-12-03T21:30:00",
+   "end": "2027-12-03T22:00:00",
+   "loc": "美国",
+   "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e3247f207d2cd13c@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9f45c14afb9f99eb83ddc82ffc1f32b2",
+  "snapshot": {
+   "uid": "e3247f207d2cd13c@calendar.local",
+   "title": "中央政治局会议（定调2028）",
+   "start": "2027-12-08T09:00:00",
+   "end": "2027-12-08T10:00:00",
+   "loc": "北京",
+   "desc": "12月初政治局会议为中央经济工作会议定调。（日期为预测）",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "07e3a934b3a3c706@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2c77f066d2b9f608bfa365a8bb0a7186",
+  "snapshot": {
+   "uid": "07e3a934b3a3c706@calendar.local",
+   "title": "CPI/PPI 公布（11月数据）（预测）",
+   "start": "2027-12-09T09:30:00",
+   "end": "2027-12-09T10:00:00",
+   "loc": "国家统计局",
+   "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "8fe1235d0c125e24@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f6fa60884a5fa876ddae9f0488adf16f",
+  "snapshot": {
+   "uid": "8fe1235d0c125e24@calendar.local",
+   "title": "沪深300等指数样本调整生效",
+   "start": "2027-12-13T09:30:00",
+   "end": "2027-12-13T10:00:00",
+   "loc": "中证指数公司",
+   "desc": "12月调样生效。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "3a258d3ef7b202ee@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7fc0eebe11c0e67587c6c9e36b2a2f30",
+  "snapshot": {
+   "uid": "3a258d3ef7b202ee@calendar.local",
+   "title": "社融/M2 公布（11月数据）（预测）",
+   "start": "2027-12-13T16:00:00",
+   "end": "2027-12-13T16:30:00",
+   "loc": "央行",
+   "desc": "通常在10-15日之间发布，具体日期不固定。社融拐点常领先股市。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "66871ab6b5b0c506@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ec8f308d0d5a123786a0514b2b235df9",
+  "snapshot": {
+   "uid": "66871ab6b5b0c506@calendar.local",
+   "title": "美国 CPI（11月数据）（预测）",
+   "start": "2027-12-13T21:30:00",
+   "end": "2027-12-13T22:00:00",
+   "loc": "美国",
+   "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ab7869fa5389eb25@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b29cf69bd85d71a055baf3fad02c4911",
+  "snapshot": {
+   "uid": "ab7869fa5389eb25@calendar.local",
+   "title": "中央经济工作会议（预测）",
+   "start": "2027-12-14T09:00:00",
+   "end": "2027-12-16T17:00:00",
+   "loc": "北京",
+   "desc": "全年最高级别经济会议，定调次年财政/货币政策。通常12月中旬连开3天。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6ab2c3ef957dcbcd@calendar.local": {
+  "seq": 0,
+  "fingerprint": "80ac6368125162f1a8d059bae8050c94",
+  "snapshot": {
+   "uid": "6ab2c3ef957dcbcd@calendar.local",
+   "title": "股指期货交割日（12月）",
+   "start": "2027-12-17T14:30:00",
+   "end": "2027-12-17T15:00:00",
+   "loc": "中金所",
+   "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "14c81ef44629020f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "415b7df006bc382f18a2af8702f63c41",
+  "snapshot": {
+   "uid": "14c81ef44629020f@calendar.local",
+   "title": "LPR 报价（12月）",
+   "start": "2027-12-20T09:15:00",
+   "end": "2027-12-20T09:45:00",
+   "loc": "央行",
+   "desc": "每月20日9:15，遇周末顺延。关注5年期以上是否下调。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "d584b53bce80bd8a@calendar.local": {
+  "seq": 0,
+  "fingerprint": "5272ade19df49ec0c30ac3c50abb420d",
+  "snapshot": {
+   "uid": "d584b53bce80bd8a@calendar.local",
+   "title": "ETF 期权到期日（12月）",
+   "start": "2027-12-22T14:30:00",
+   "end": "2027-12-22T15:00:00",
+   "loc": "上交所/深交所",
+   "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "36c170610655e0a9@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b20f3735bfe4af52b72097e8394e2a52",
+  "snapshot": {
+   "uid": "36c170610655e0a9@calendar.local",
+   "title": "PMI 公布（12月）",
+   "start": "2027-12-31T09:30:00",
+   "end": "2027-12-31T10:00:00",
+   "loc": "国家统计局",
+   "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
+   "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
  }
 }
