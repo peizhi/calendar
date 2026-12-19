@@ -224,15 +224,15 @@
   "cancelled_at": null
  },
  "a3d4bb2e2756f661@calendar.local": {
-  "seq": 0,
-  "fingerprint": "352bd2f869aa889586aafa6319b801f0",
+  "seq": 1,
+  "fingerprint": "cc658ecb0bf1c9e0c0417b7d4249ad5d",
   "snapshot": {
    "uid": "a3d4bb2e2756f661@calendar.local",
    "title": "中电联电力供需形势报告（预计）",
    "start": "2027-01-25T09:00:00",
    "end": "2027-01-25T10:00:00",
    "loc": "北京",
-   "desc": "全年用电量增速与供需缺口预测，电力板块年度锚。",
+   "desc": "全年用电量增速与供需缺口预估，电力板块年度锚。",
    "allday": false,
    "status": "CONFIRMED",
    "cancelled": false
