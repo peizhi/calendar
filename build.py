@@ -44,7 +44,6 @@ EXCEL_EPOCH = datetime(1899, 12, 30)
 
 # 表头别名：容忍列顺序变化、名字微调
 ALIASES = {
-    "uid":   ["编号", "id", "uid", "序号"],
     "title": ["标题", "主题", "summary", "名称"],
     "start": ["开始", "开始时间", "start", "起始"],
     "end":   ["结束", "结束时间", "end", "终止"],
@@ -167,13 +166,12 @@ def load_events(path):
         status_raw = str(cell(r, "status") or "").strip().lower()
         cancelled = status_raw in ("取消", "已取消", "cancelled", "canceled", "x")
 
-        uid_raw = str(cell(r, "uid") or "").strip()
-        if uid_raw:
-            uid = f"{uid_raw}@{UID_DOMAIN}"
-        else:
-            # 没有编号列时退化用内容指纹，改标题/改时间会变成新事件
-            fp = f"{title}|{start.isoformat()}"
-            uid = hashlib.md5(fp.encode("utf-8")).hexdigest()[:16] + f"@{UID_DOMAIN}"
+        # UID 只由「标题 + 开始时间」决定，不再依赖手工编号列：
+        #   * 插入 / 删除 / 调整行序，都不影响其他条目的身份
+        #   * 改地点 / 备注 / 结束时间，UID 不变，原地更新
+        #   * 改标题或开始时间，会重建这一条（视觉上等价，只是换了身份）
+        fp = f"{title}|{start.isoformat()}"
+        uid = hashlib.md5(fp.encode("utf-8")).hexdigest()[:16] + f"@{UID_DOMAIN}"
 
         events.append({
             "uid": uid,

@@ -1,6 +1,81 @@
 {
- "E001@calendar.local": {
+ "cc5501ed3d2a7f9b@calendar.local": {
   "seq": 0,
+  "fingerprint": "07eabf2a248eb6b4024b957918a3d4ae",
+  "snapshot": {
+   "uid": "cc5501ed3d2a7f9b@calendar.local",
+   "title": "家庭会议",
+   "start": "2026-12-21T20:00:00",
+   "end": "2026-12-21T21:00:00",
+   "loc": "家里",
+   "desc": "讨论下周安排",
+   "allday": false,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "2f589e6abfd88682@calendar.local": {
+  "seq": 0,
+  "fingerprint": "4d6511caa253ff5dca638a51c3bf83ea",
+  "snapshot": {
+   "uid": "2f589e6abfd88682@calendar.local",
+   "title": "测试数据",
+   "start": "2026-12-25T00:00:00",
+   "end": "2026-12-26T00:00:00",
+   "loc": "学校礼堂",
+   "desc": "",
+   "allday": true,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "95b94c8c835fb6e8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "11cb3e1cd2d312ee1dd0450680221f21",
+  "snapshot": {
+   "uid": "95b94c8c835fb6e8@calendar.local",
+   "title": "元旦",
+   "start": "2027-01-01T00:00:00",
+   "end": "2027-01-02T00:00:00",
+   "loc": "",
+   "desc": "",
+   "allday": true,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "92f5e7a0aa67ddc3@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f6291240d09c62c151155fd931928f8d",
+  "snapshot": {
+   "uid": "92f5e7a0aa67ddc3@calendar.local",
+   "title": "体检打算",
+   "start": "2026-12-28T08:30:00",
+   "end": "2026-12-30T11:00:00",
+   "loc": "市一医院",
+   "desc": "空腹",
+   "allday": false,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "9f1a6644d78983ca@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7a34aef9c135ab01707a894976658282",
+  "snapshot": {
+   "uid": "9f1a6644d78983ca@calendar.local",
+   "title": "是的发生的",
+   "start": "2026-12-31T00:00:00",
+   "end": "2027-01-05T00:00:00",
+   "loc": "广州",
+   "desc": "nothing",
+   "allday": true,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "E001@calendar.local": {
+  "seq": 1,
   "fingerprint": "64220d1fce20b482c9c8f7479b04d3cf",
   "snapshot": {
    "uid": "E001@calendar.local",
@@ -12,10 +87,10 @@
    "allday": false,
    "cancelled": false
   },
-  "cancelled_at": null
+  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
  },
  "E002@calendar.local": {
-  "seq": 1,
+  "seq": 2,
   "fingerprint": "1c1e7707baacb7b83c7091f756f24fba",
   "snapshot": {
    "uid": "E002@calendar.local",
@@ -27,10 +102,10 @@
    "allday": true,
    "cancelled": false
   },
-  "cancelled_at": null
+  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
  },
  "E003@calendar.local": {
-  "seq": 0,
+  "seq": 1,
   "fingerprint": "ab034abcb50966d1e7235d6120e067c0",
   "snapshot": {
    "uid": "E003@calendar.local",
@@ -42,10 +117,10 @@
    "allday": true,
    "cancelled": false
   },
-  "cancelled_at": null
+  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
  },
  "E004@calendar.local": {
-  "seq": 1,
+  "seq": 2,
   "fingerprint": "bada4a5e00f68cda28afa023acafbb40",
   "snapshot": {
    "uid": "E004@calendar.local",
@@ -57,10 +132,10 @@
    "allday": false,
    "cancelled": false
   },
-  "cancelled_at": null
+  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
  },
  "E005@calendar.local": {
-  "seq": 0,
+  "seq": 1,
   "fingerprint": "00c625acf3567d680980067e9d610e05",
   "snapshot": {
    "uid": "E005@calendar.local",
@@ -72,6 +147,6 @@
    "allday": true,
    "cancelled": false
   },
-  "cancelled_at": null
+  "cancelled_at": "2026-12-20T00:46:51.710460+08:00"
  }
 }
