@@ -31,6 +31,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 SRC_XLSX = os.path.join(BASE, "日程表.xlsx")
 SRC_CSV = os.path.join(BASE, "日程表.csv")
 OUT_ICS = os.path.join(BASE, "calendar.ics")
+MIRROR_ICS = os.path.join(BASE, "a-share.ics")   # 同一份内容的备用地址，用于绕开 Google 对旧 URL 的抓取缓存
 STATE = os.path.join(BASE, "state.json")
 
 # 中国无夏令时，固定 +8 就绝对准确，且不依赖 tzdata
@@ -369,12 +370,16 @@ def main():
             if _strip(old) == _strip(payload):
                 with open(STATE, "w", encoding="utf-8") as f:
                     json.dump(new_state, f, ensure_ascii=False, indent=1)
+                with open(MIRROR_ICS, "wb") as f:
+                    f.write(payload.encode("utf-8"))
                 print(f"[=] 日程无变化，保持不变（{len(new_state)} 条）")
                 return 0
         except Exception:
             pass
 
     with open(OUT_ICS, "wb") as f:      # 二进制写，防止 Windows 再补一层换行
+        f.write(payload.encode("utf-8"))
+    with open(MIRROR_ICS, "wb") as f:   # 备用地址，内容与主文件完全一致
         f.write(payload.encode("utf-8"))
 
     with open(STATE, "w", encoding="utf-8") as f:
