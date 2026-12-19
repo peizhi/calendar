@@ -1,4 +1,5 @@
 @echo off
+chcp 936 >nul
 setlocal
 cd /d "%~dp0"
 
@@ -21,7 +22,7 @@ echo [1/3] 暂存变更...
 "%GIT%" add -A
 
 echo [2/3] 提交...
-"%GIT%" commit -m "update calendar %date% %time%" >nul 2>&1
+"%GIT%" commit -m "update calendar" >nul 2>&1
 if errorlevel 1 echo       内容无变化，跳过提交
 
 echo [3/3] 推送...
