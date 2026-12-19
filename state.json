@@ -1647,22 +1647,6 @@
   },
   "cancelled_at": null
  },
- "a0c290a912db2d64@calendar.local": {
-  "seq": 0,
-  "fingerprint": "2b6317305e9339e044e51286753baa95",
-  "snapshot": {
-   "uid": "a0c290a912db2d64@calendar.local",
-   "title": "业绩真空期（5/1-6/30）",
-   "start": "2027-05-01T00:00:00",
-   "end": "2027-07-01T00:00:00",
-   "loc": "",
-   "desc": "年报一季报出完、中报预告未至，缺业绩催化，行情多由政策与题材驱动，波动放大。",
-   "allday": true,
-   "status": "CONFIRMED",
-   "cancelled": false
-  },
-  "cancelled_at": null
- },
  "ea1e882fe56693aa@calendar.local": {
   "seq": 0,
   "fingerprint": "0b59f4ccaec9f539b719d1dcf70545d6",
@@ -3200,7 +3184,7 @@
   "cancelled_at": null
  },
  "ffdf8c66a211711d@calendar.local": {
-  "seq": 1,
+  "seq": 0,
   "fingerprint": "f5a8b2b5f1a082f0c324b5262bd06687",
   "snapshot": {
    "uid": "ffdf8c66a211711d@calendar.local",
@@ -3408,7 +3392,7 @@
   "cancelled_at": null
  },
  "2e7f64afe993b7e2@calendar.local": {
-  "seq": 1,
+  "seq": 0,
   "fingerprint": "4b85ffa5e0d3fd51e949f5887045241c",
   "snapshot": {
    "uid": "2e7f64afe993b7e2@calendar.local",
@@ -3769,22 +3753,6 @@
    "end": "2027-11-01T00:00:00",
    "loc": "",
    "desc": "10月31日前披露完三季报。",
-   "allday": true,
-   "status": "CONFIRMED",
-   "cancelled": false
-  },
-  "cancelled_at": null
- },
- "c23763d9ede45da4@calendar.local": {
-  "seq": 0,
-  "fingerprint": "230362dc45a0bc1827ccd21dbe227651",
-  "snapshot": {
-   "uid": "c23763d9ede45da4@calendar.local",
-   "title": "业绩真空期（11/1-12/31）",
-   "start": "2027-11-01T00:00:00",
-   "end": "2028-01-01T00:00:00",
-   "loc": "",
-   "desc": "三季报出完到年报预告前，同样缺业绩验证，题材与政策预期主导。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
