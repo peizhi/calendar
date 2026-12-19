@@ -15,16 +15,16 @@
   "cancelled_at": null
  },
  "E002@calendar.local": {
-  "seq": 0,
-  "fingerprint": "c0336d8b90c84c5e0964b98d6a87a9e7",
+  "seq": 1,
+  "fingerprint": "1c1e7707baacb7b83c7091f756f24fba",
   "snapshot": {
    "uid": "E002@calendar.local",
-   "title": "小升初家长会",
-   "start": "2026-12-25T19:00:00",
-   "end": "2026-12-25T20:30:00",
+   "title": "测试数据",
+   "start": "2026-12-25T00:00:00",
+   "end": "2026-12-26T00:00:00",
    "loc": "学校礼堂",
    "desc": "",
-   "allday": false,
+   "allday": true,
    "cancelled": false
   },
   "cancelled_at": null
@@ -45,16 +45,31 @@
   "cancelled_at": null
  },
  "E004@calendar.local": {
-  "seq": 0,
-  "fingerprint": "11e4a8b0266d25510ec1d639ed23b92b",
+  "seq": 1,
+  "fingerprint": "bada4a5e00f68cda28afa023acafbb40",
   "snapshot": {
    "uid": "E004@calendar.local",
-   "title": "体检",
+   "title": "体检打算",
    "start": "2026-12-28T08:30:00",
-   "end": "2026-12-28T11:00:00",
+   "end": "2026-12-30T11:00:00",
    "loc": "市一医院",
    "desc": "空腹",
    "allday": false,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "E005@calendar.local": {
+  "seq": 0,
+  "fingerprint": "00c625acf3567d680980067e9d610e05",
+  "snapshot": {
+   "uid": "E005@calendar.local",
+   "title": "是的发生的",
+   "start": "2026-12-31T00:00:00",
+   "end": "2027-01-05T00:00:00",
+   "loc": "广州",
+   "desc": "nothing",
+   "allday": true,
    "cancelled": false
   },
   "cancelled_at": null

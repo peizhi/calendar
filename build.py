@@ -20,7 +20,12 @@ import sys
 from datetime import date, datetime, time as dtime, timedelta, timezone
 
 if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    try:
+        # 保留系统默认编码（Windows 控制台为 GBK），只做容错，
+        # 强制 utf-8 会让中文在 cmd 窗口里变成乱码
+        sys.stdout.reconfigure(errors="replace")
+    except Exception:
+        pass
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SRC_XLSX = os.path.join(BASE, "日程表.xlsx")
@@ -331,6 +336,24 @@ def main():
     body = head + lines + ["END:VCALENDAR"]
 
     payload = "\r\n".join(fold(l) for l in body) + "\r\n"
+
+    # 内容（除时间戳外）没变就不重写文件，避免每次双击都产生一条无意义提交
+    def _strip(t):
+        return "\n".join(x for x in t.replace("\r\n", "\n").split("\n")
+                         if not x.startswith(("DTSTAMP:", "LAST-MODIFIED:")))
+
+    if os.path.exists(OUT_ICS):
+        try:
+            with open(OUT_ICS, "r", encoding="utf-8") as f:
+                old = f.read()
+            if _strip(old) == _strip(payload):
+                with open(STATE, "w", encoding="utf-8") as f:
+                    json.dump(new_state, f, ensure_ascii=False, indent=1)
+                print(f"[=] 日程无变化，保持不变（{len(new_state)} 条）")
+                return 0
+        except Exception:
+            pass
+
     with open(OUT_ICS, "wb") as f:      # 二进制写，防止 Windows 再补一层换行
         f.write(payload.encode("utf-8"))
 

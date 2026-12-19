@@ -1,51 +1,51 @@
 @echo off
-chcp 65001 >nul
 setlocal
 cd /d "%~dp0"
 
-rem ---- å®šä½ Pythonï¼ˆä¼˜å…ˆç»å¯¹è·¯å¾„ï¼Œæ‰¾ä¸åˆ°å†é€€å› PATHï¼‰----
 set "PY=C:\Users\Peizhi\AppData\Local\Programs\Python\Python312\python.exe"
 if not exist "%PY%" set "PY=python"
 
-rem ---- å®šä½ Git ----
 set "GIT=C:\Program Files\Git\cmd\git.exe"
 if not exist "%GIT%" set "GIT=git"
 
 echo ============================================
-echo   ç”Ÿæˆå¹¶å‘å¸ƒæ—¥å†
+echo   Éú³É²¢·¢²¼ÈÕÀú
 echo ============================================
 echo.
 
 "%PY%" build.py
-if errorlevel 1 (
-    echo.
-    echo [x] ç”Ÿæˆå¤±è´¥ï¼Œæœªä¸Šä¼ ã€‚
-    echo     å¤šæ•°æ˜¯ã€Œæ—¥ç¨‹è¡¨.xlsxã€é‡Œã€Œæ ‡é¢˜ã€æˆ–ã€Œå¼€å§‹ã€åˆ—æ²¡å¡«ã€‚
-    pause
-    exit /b 1
-)
+if errorlevel 1 goto FAIL
 
 echo.
-echo [1/3] æš‚å­˜å˜æ›´...
+echo [1/3] Ôİ´æ±ä¸ü...
 "%GIT%" add -A
 
-echo [2/3] æäº¤...
+echo [2/3] Ìá½»...
 "%GIT%" commit -m "update calendar %date% %time%" >nul 2>&1
-if errorlevel 1 echo       ^(å†…å®¹æ— å˜åŒ–ï¼Œè·³è¿‡æäº¤^)
+if errorlevel 1 echo       ÄÚÈİÎŞ±ä»¯£¬Ìø¹ıÌá½»
 
-echo [3/3] æ¨é€...
+echo [3/3] ÍÆËÍ...
 "%GIT%" push
-if errorlevel 1 (
-    echo.
-    echo [x] æ¨é€å¤±è´¥ã€‚
-    echo     è‹¥å¼¹å‡ºç™»å½•çª—å£ï¼Œè¯·ç”¨ GitHub è´¦å·å®Œæˆæˆæƒåé‡è¯•ã€‚
-    pause
-    exit /b 1
-)
+if errorlevel 1 goto PUSHFAIL
 
 echo.
 echo ============================================
-echo   å®Œæˆã€‚çº¿ä¸Šçº¦ 1 åˆ†é’Ÿå†…ç”Ÿæ•ˆã€‚
-echo   è®¢é˜…åœ°å€ï¼šhttps://peizhi.github.io/calendar/calendar.ics
+echo   Íê³É¡£ÏßÉÏÔ¼ 1 ·ÖÖÓÄÚÉúĞ§¡£
+echo   ¶©ÔÄµØÖ·£ºhttps://peizhi.github.io/calendar/calendar.ics
 echo ============================================
 pause
+exit /b 0
+
+:FAIL
+echo.
+echo [x] Éú³ÉÊ§°Ü£¬Î´ÉÏ´«¡£
+echo     Çë¼ì²é¡¸ÈÕ³Ì±í.xlsx¡¹ÖĞ¡¸±êÌâ¡¹ºÍ¡¸¿ªÊ¼¡¹Á½ÁĞÊÇ·ñÎª¿Õ¡£
+pause
+exit /b 1
+
+:PUSHFAIL
+echo.
+echo [x] ÍÆËÍÊ§°Ü¡£
+echo     Èôµ¯³öµÇÂ¼´°¿Ú£¬ÇëÓÃ GitHub ÕËºÅÍê³ÉÊÚÈ¨ºóÖØÊÔ¡£
+pause
+exit /b 1
