@@ -21,9 +21,9 @@ from datetime import date, datetime, time as dtime, timedelta, timezone
 
 if hasattr(sys.stdout, "reconfigure"):
     try:
-        # 保留系统默认编码（Windows 控制台为 GBK），只做容错，
-        # 强制 utf-8 会让中文在 cmd 窗口里变成乱码
-        sys.stdout.reconfigure(errors="replace")
+        # bat 里已 chcp 936，这里让重定向/管道时的字节也是 GBK，保持一致；
+        # 控制台场景 Python 走 WriteConsoleW（Unicode），不受影响
+        sys.stdout.reconfigure(encoding="gbk", errors="replace")
     except Exception:
         pass
 
