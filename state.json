@@ -3200,15 +3200,15 @@
   "cancelled_at": null
  },
  "ffdf8c66a211711d@calendar.local": {
-  "seq": 0,
-  "fingerprint": "e1d0dd3cada4773290f2d2b82f94191a",
+  "seq": 1,
+  "fingerprint": "f5a8b2b5f1a082f0c324b5262bd06687",
   "snapshot": {
    "uid": "ffdf8c66a211711d@calendar.local",
    "title": "中秋休市（9/15）・吃月饼赏月亮，吃涨停奔太阳",
    "start": "2027-09-15T00:00:00",
    "end": "2027-09-16T00:00:00",
    "loc": "",
-   "desc": "A股休市1天，9/16（周四）恢复交易。",
+   "desc": "A股休市1天，9/16（周四）恢复交易。注：圈里「一个太阳」就是一个亿，属A9段位；「奔太阳」就是祝兄弟们早日资产过亿、抬头见日。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
@@ -3408,15 +3408,15 @@
   "cancelled_at": null
  },
  "2e7f64afe993b7e2@calendar.local": {
-  "seq": 0,
-  "fingerprint": "6e58d6b2fbe52149192e3a0672dd3d32",
+  "seq": 1,
+  "fingerprint": "4b85ffa5e0d3fd51e949f5887045241c",
   "snapshot": {
    "uid": "2e7f64afe993b7e2@calendar.local",
    "title": "国庆休市（10/1-10/7）・欢度国庆红十月，乘坐升浪A10现",
    "start": "2027-10-01T00:00:00",
    "end": "2027-10-08T00:00:00",
    "loc": "",
-   "desc": "A股休市7天，10/8（周五）恢复交易。10月是三季报披露月，节后注意业绩分化。",
+   "desc": "A股休市7天，10/8（周五）恢复交易。10月是三季报披露月，节后注意业绩分化。注：A10是圈里的资产等级，10亿段位；「乘坐升浪A10现」就是祝各位乘着主升浪，早日摸到十亿门槛。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
