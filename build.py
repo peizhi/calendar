@@ -5,7 +5,7 @@
 日常用法：改完 Excel，双击「更新日历.bat」即可。
 
 设计要点（都是踩过的坑）：
-  * UID 稳定：来自「编号」列，编号不变则事件身份不变
+  * UID 稳定：来自「标题 + 开始时间」的内容哈希，无需手工编号
   * SEQUENCE 递增：内容一改就 +1，客户端才会认更新
   * 删除不消失：先输出 STATUS:CANCELLED 保留 30 天，避免别人日历里残留幽灵事件
   * 折行按 75 字节（不是字符），中文不会把 UTF-8 切断
@@ -152,6 +152,13 @@ def load_events(path):
 
         allday = is_truthy(cell(r, "allday"))
         end = parse_dt(cell(r, "end"))
+        # 智能兜底：没标「全天」，但时间只精确到日期（00:00:00），
+        # 且结束也是日期（00:00:00）或留空 → 自动按全天处理，
+        # 避免退化成「凌晨 00:00 的会议」
+        if (not allday
+                and (start.hour, start.minute, start.second) == (0, 0, 0)
+                and (end is None or (end.hour, end.minute, end.second) == (0, 0, 0))):
+            allday = True
         if allday:
             start = start.replace(hour=0, minute=0, second=0, microsecond=0)
             end = (end or start).replace(hour=0, minute=0, second=0, microsecond=0)
@@ -164,7 +171,13 @@ def load_events(path):
                 end = start + timedelta(hours=1)
 
         status_raw = str(cell(r, "status") or "").strip().lower()
-        cancelled = status_raw in ("取消", "已取消", "cancelled", "canceled", "x")
+        if status_raw in ("取消", "已取消", "cancelled", "canceled", "x"):
+            status = "CANCELLED"
+        elif status_raw in ("暂定", "待定", "tentative", "?"):
+            status = "TENTATIVE"
+        else:
+            status = "CONFIRMED"
+        cancelled = status == "CANCELLED"
 
         # UID 只由「标题 + 开始时间」决定，不再依赖手工编号列：
         #   * 插入 / 删除 / 调整行序，都不影响其他条目的身份
@@ -181,6 +194,7 @@ def load_events(path):
             "loc": str(cell(r, "loc") or "").strip(),
             "desc": str(cell(r, "desc") or "").strip(),
             "allday": allday,
+            "status": status,
             "cancelled": cancelled,
         })
     return events
@@ -245,7 +259,8 @@ def build_vevent(ev, seq, stamp):
         L.append(f"LOCATION:{esc(ev['loc'])}")
     if ev.get("desc"):
         L.append(f"DESCRIPTION:{esc(ev['desc'])}")
-    L.append("STATUS:CANCELLED" if ev.get("cancelled") else "STATUS:CONFIRMED")
+    L.append("STATUS:" + ("CANCELLED" if ev.get("cancelled")
+                          else (ev.get("status") or "CONFIRMED")))
     L.append("TRANSP:OPAQUE")
     # 提醒：开会前 15 分钟（-PT15M）。不想要就删掉这一行和 END 前那行
     L.append("BEGIN:VALARM")

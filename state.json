@@ -1,7 +1,7 @@
 {
  "cc5501ed3d2a7f9b@calendar.local": {
-  "seq": 0,
-  "fingerprint": "07eabf2a248eb6b4024b957918a3d4ae",
+  "seq": 1,
+  "fingerprint": "c2b0c4fc08473150087add7ba7725d10",
   "snapshot": {
    "uid": "cc5501ed3d2a7f9b@calendar.local",
    "title": "家庭会议",
@@ -10,13 +10,14 @@
    "loc": "家里",
    "desc": "讨论下周安排",
    "allday": false,
+   "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
  "2f589e6abfd88682@calendar.local": {
-  "seq": 0,
-  "fingerprint": "4d6511caa253ff5dca638a51c3bf83ea",
+  "seq": 1,
+  "fingerprint": "9e05527aa47fd64b5b97186846a0a4f1",
   "snapshot": {
    "uid": "2f589e6abfd88682@calendar.local",
    "title": "测试数据",
@@ -25,13 +26,14 @@
    "loc": "学校礼堂",
    "desc": "",
    "allday": true,
+   "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
  "95b94c8c835fb6e8@calendar.local": {
-  "seq": 0,
-  "fingerprint": "11cb3e1cd2d312ee1dd0450680221f21",
+  "seq": 1,
+  "fingerprint": "493eb1fb96010bffd3f1a47b85f4160b",
   "snapshot": {
    "uid": "95b94c8c835fb6e8@calendar.local",
    "title": "元旦",
@@ -40,13 +42,14 @@
    "loc": "",
    "desc": "",
    "allday": true,
+   "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
  "92f5e7a0aa67ddc3@calendar.local": {
-  "seq": 0,
-  "fingerprint": "f6291240d09c62c151155fd931928f8d",
+  "seq": 1,
+  "fingerprint": "81d63d154cf3197b8cc2f2d668eab970",
   "snapshot": {
    "uid": "92f5e7a0aa67ddc3@calendar.local",
    "title": "体检打算",
@@ -55,13 +58,14 @@
    "loc": "市一医院",
    "desc": "空腹",
    "allday": false,
+   "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
  "9f1a6644d78983ca@calendar.local": {
-  "seq": 0,
-  "fingerprint": "7a34aef9c135ab01707a894976658282",
+  "seq": 1,
+  "fingerprint": "20ca7188f3c9b00d8ae0f5a233302adf",
   "snapshot": {
    "uid": "9f1a6644d78983ca@calendar.local",
    "title": "是的发生的",
@@ -70,6 +74,7 @@
    "loc": "广州",
    "desc": "nothing",
    "allday": true,
+   "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
