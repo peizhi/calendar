@@ -8,14 +8,24 @@
 
 ## 订阅地址
 
+推荐用这个（新地址，不会命中旧的抓取缓存）：
+
+```
+https://peizhi.github.io/calendar/a-share.ics
+```
+
+备用地址，内容完全相同、同步更新：
+
 ```
 https://peizhi.github.io/calendar/calendar.ics
 ```
 
+两个文件由同一次生成写出，字节级一致。如果某个客户端拉到了旧内容，换另一个地址通常立刻恢复——这是 Google 按 URL 缓存抓取结果的缘故，跟服务端无关。
+
 苹果设备可以直接用：
 
 ```
-webcal://peizhi.github.io/calendar/calendar.ics
+webcal://peizhi.github.io/calendar/a-share.ics
 ```
 
 各平台入口：

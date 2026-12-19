@@ -32,7 +32,7 @@ if errorlevel 1 goto PUSHFAIL
 echo.
 echo ============================================
 echo   完成。线上约 1 分钟内生效。
-echo   订阅地址：https://peizhi.github.io/calendar/calendar.ics
+echo   订阅地址：https://peizhi.github.io/calendar/a-share.ics
 echo ============================================
 pause
 exit /b 0
