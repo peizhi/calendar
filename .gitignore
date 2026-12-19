@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# 系统垃圾文件
+Thumbs.db
+desktop.ini
+~$*.xlsx
+
+# 注意：state.json 必须提交，它是版本号记录，删了会导致事件版本重置
+# 注意：calendar.ics 必须提交，它就是发布内容

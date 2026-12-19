@@ -1,0 +1,62 @@
+{
+ "E001@calendar.local": {
+  "seq": 0,
+  "fingerprint": "64220d1fce20b482c9c8f7479b04d3cf",
+  "snapshot": {
+   "uid": "E001@calendar.local",
+   "title": "家庭会议",
+   "start": "2026-12-21T20:00:00",
+   "end": "2026-12-21T21:00:00",
+   "loc": "家里",
+   "desc": "讨论下周安排",
+   "allday": false,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "E002@calendar.local": {
+  "seq": 0,
+  "fingerprint": "c0336d8b90c84c5e0964b98d6a87a9e7",
+  "snapshot": {
+   "uid": "E002@calendar.local",
+   "title": "小升初家长会",
+   "start": "2026-12-25T19:00:00",
+   "end": "2026-12-25T20:30:00",
+   "loc": "学校礼堂",
+   "desc": "",
+   "allday": false,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "E003@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ab034abcb50966d1e7235d6120e067c0",
+  "snapshot": {
+   "uid": "E003@calendar.local",
+   "title": "元旦",
+   "start": "2027-01-01T00:00:00",
+   "end": "2027-01-02T00:00:00",
+   "loc": "",
+   "desc": "",
+   "allday": true,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "E004@calendar.local": {
+  "seq": 0,
+  "fingerprint": "11e4a8b0266d25510ec1d639ed23b92b",
+  "snapshot": {
+   "uid": "E004@calendar.local",
+   "title": "体检",
+   "start": "2026-12-28T08:30:00",
+   "end": "2026-12-28T11:00:00",
+   "loc": "市一医院",
+   "desc": "空腹",
+   "allday": false,
+   "cancelled": false
+  },
+  "cancelled_at": null
+ }
+}
