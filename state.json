@@ -15,6 +15,70 @@
   },
   "cancelled_at": null
  },
+ "d9254686f2583578@calendar.local": {
+  "seq": 0,
+  "fingerprint": "51a013303031ca48ca7c5f698faa38a7",
+  "snapshot": {
+   "uid": "d9254686f2583578@calendar.local",
+   "title": "黑色星期四",
+   "start": "2026-12-24T00:00:00",
+   "end": "2026-12-25T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "63e1863d3b960fa2@calendar.local": {
+  "seq": 0,
+  "fingerprint": "83fb943978f957ffaa637666b6869990",
+  "snapshot": {
+   "uid": "63e1863d3b960fa2@calendar.local",
+   "title": "元旦前倒数第2个交易日",
+   "start": "2026-12-30T00:00:00",
+   "end": "2026-12-31T00:00:00",
+   "loc": "",
+   "desc": "长假前资金撤离窗口，成交常缩量、高位题材股易回落。打算持币过节的，一般在这两天减仓。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "1386216b780f8304@calendar.local": {
+  "seq": 0,
+  "fingerprint": "9fe84e55be31bd6f3bb907d52b54d3c6",
+  "snapshot": {
+   "uid": "1386216b780f8304@calendar.local",
+   "title": "元旦前倒数第1个交易日（节前最后一日）",
+   "start": "2026-12-31T00:00:00",
+   "end": "2027-01-01T00:00:00",
+   "loc": "",
+   "desc": "节前最后交易日。融资盘降杠杆、机构降仓，尾盘常见资金撤离；「节前资金流出」是民间经验，不是必然。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "d094325de806b4fa@calendar.local": {
+  "seq": 0,
+  "fingerprint": "bc63891a0cca019299584d7533614dfe",
+  "snapshot": {
+   "uid": "d094325de806b4fa@calendar.local",
+   "title": "黑色星期四",
+   "start": "2026-12-31T00:00:00",
+   "end": "2027-01-01T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "44993a98b2f2ecf9@calendar.local": {
   "seq": 0,
   "fingerprint": "7ffbd8f22b712421ab26d0ed573ffb90",
@@ -31,16 +95,32 @@
   },
   "cancelled_at": null
  },
- "c8d43ff8794c8bf5@calendar.local": {
+ "ca3bba2a1ab7235a@calendar.local": {
   "seq": 0,
-  "fingerprint": "a0a14c62c6fa56222d811cf10bb8e1b0",
+  "fingerprint": "78c5afd60397ba5032b6fbfb08c623b1",
   "snapshot": {
-   "uid": "c8d43ff8794c8bf5@calendar.local",
-   "title": "元旦休市（1/1-1/3）",
+   "uid": "ca3bba2a1ab7235a@calendar.local",
+   "title": "元旦休市（1/1-1/3）· 新年开门红，账户长红",
    "start": "2027-01-01T00:00:00",
    "end": "2027-01-04T00:00:00",
    "loc": "",
-   "desc": "A股休市3天，1/4（周一）恢复交易。",
+   "desc": "A股休市3天，1/4（周一）恢复交易。愿新年第一根K线是红的。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "530d3c7034f6491a@calendar.local": {
+  "seq": 0,
+  "fingerprint": "96b8e370e69eaeb548be33ea7d4ac25b",
+  "snapshot": {
+   "uid": "530d3c7034f6491a@calendar.local",
+   "title": "「春季躁动」窗口开启",
+   "start": "2027-01-04T00:00:00",
+   "end": "2027-01-05T00:00:00",
+   "loc": "",
+   "desc": "年初流动性宽松、机构重新配置，1-3月常有一波躁动；但1月底年报预告雷区会打断。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
@@ -58,6 +138,22 @@
    "loc": "拉斯维加斯",
    "desc": "展期 1/6-1/9。全球最大消费电子展，AI硬件、机器人、智能驾驶新品集中发布。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "9d90d26ea2497ce8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "c5ef063e98e55963cb3c25ceed373c5c",
+  "snapshot": {
+   "uid": "9d90d26ea2497ce8@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-01-07T00:00:00",
+   "end": "2027-01-08T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -122,6 +218,22 @@
    "loc": "美国",
    "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e1fc262673b6e99f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "18ebf437dcc3f818badea91573d1d1ed",
+  "snapshot": {
+   "uid": "e1fc262673b6e99f@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-01-14T00:00:00",
+   "end": "2027-01-15T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -223,8 +335,24 @@
   },
   "cancelled_at": null
  },
+ "bd2b83dffdd6f4c7@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1be7a5f83bf8b1178a93a25ba1784ae0",
+  "snapshot": {
+   "uid": "bd2b83dffdd6f4c7@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-01-21T00:00:00",
+   "end": "2027-01-22T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "a3d4bb2e2756f661@calendar.local": {
-  "seq": 1,
+  "seq": 0,
   "fingerprint": "cc658ecb0bf1c9e0c0417b7d4249ad5d",
   "snapshot": {
    "uid": "a3d4bb2e2756f661@calendar.local",
@@ -287,6 +415,22 @@
   },
   "cancelled_at": null
  },
+ "d38ca8a9aa154104@calendar.local": {
+  "seq": 0,
+  "fingerprint": "887cb53f9457dc07b29bcf788502b138",
+  "snapshot": {
+   "uid": "d38ca8a9aa154104@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-01-28T00:00:00",
+   "end": "2027-01-29T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "9a267e9a748c3e4a@calendar.local": {
   "seq": 0,
   "fingerprint": "1741a8099bfaa4ea5c9a69d58b3309ca",
@@ -335,32 +479,96 @@
   },
   "cancelled_at": null
  },
- "089072918e1f50d6@calendar.local": {
+ "f41dc858a73cb164@calendar.local": {
   "seq": 0,
-  "fingerprint": "cf4a828367774153aecc63aa78e9506d",
+  "fingerprint": "6c6a63169ddabe6aaeea03198f168036",
   "snapshot": {
-   "uid": "089072918e1f50d6@calendar.local",
-   "title": "年报业绩预告截止日",
+   "uid": "f41dc858a73cb164@calendar.local",
+   "title": "年报业绩预告截止（所有板块）",
    "start": "2027-01-31T00:00:00",
    "end": "2027-02-01T00:00:00",
    "loc": "",
-   "desc": "净利润为负、扭亏、变动超50%的公司必须在此前预告。1月底雷最多。",
+   "desc": "净利润为负、扭亏、变动超50%的公司必须在此前预告。1月底是全年第一波业绩雷。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
   "cancelled_at": null
  },
- "2a8c0ccaff0c92e8@calendar.local": {
+ "0824defb28880117@calendar.local": {
   "seq": 0,
-  "fingerprint": "96b0bd3067d28baeea59556c67073350",
+  "fingerprint": "945683da0c81fb624b0125ef7b711431",
   "snapshot": {
-   "uid": "2a8c0ccaff0c92e8@calendar.local",
-   "title": "春节休市（2/5-2/13）",
+   "uid": "0824defb28880117@calendar.local",
+   "title": "春节前倒数第3个交易日 · 持股还是持币",
+   "start": "2027-02-02T00:00:00",
+   "end": "2027-02-03T00:00:00",
+   "loc": "",
+   "desc": "春节休市最长，融资盘利息成本最高，「持股过节」与「持币过节」的讨论最集中。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "30ef1115b09e4003@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2f7d4a52d73a2087c246eb30934df058",
+  "snapshot": {
+   "uid": "30ef1115b09e4003@calendar.local",
+   "title": "春节前倒数第2个交易日",
+   "start": "2027-02-03T00:00:00",
+   "end": "2027-02-04T00:00:00",
+   "loc": "",
+   "desc": "长假前资金撤离窗口，成交常缩量、高位题材股易回落。打算持币过节的，一般在这两天减仓。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "09bddb78359745f9@calendar.local": {
+  "seq": 0,
+  "fingerprint": "17c0ea854d941b25dd98a8be86f765ee",
+  "snapshot": {
+   "uid": "09bddb78359745f9@calendar.local",
+   "title": "春节前倒数第1个交易日（节前最后一日）",
+   "start": "2027-02-04T00:00:00",
+   "end": "2027-02-05T00:00:00",
+   "loc": "",
+   "desc": "节前最后交易日。融资盘降杠杆、机构降仓，尾盘常见资金撤离；「节前资金流出」是民间经验，不是必然。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "dac710e90f055b68@calendar.local": {
+  "seq": 0,
+  "fingerprint": "039d5a65974a1938c6d1bc37fe27c079",
+  "snapshot": {
+   "uid": "dac710e90f055b68@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-02-04T00:00:00",
+   "end": "2027-02-05T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "742e97d7e2502057@calendar.local": {
+  "seq": 0,
+  "fingerprint": "4e1a1086b4367501d23a0a5742bbb911",
+  "snapshot": {
+   "uid": "742e97d7e2502057@calendar.local",
+   "title": "春节休市（2/5-2/13）· 羊年大发，持股迎红包",
    "start": "2027-02-05T00:00:00",
    "end": "2027-02-14T00:00:00",
    "loc": "",
-   "desc": "A股休市9天，2/14（周日）调休上班，2/15（周一）恢复交易。节前最后交易日为2/4。",
+   "desc": "A股休市9天，2/14（周日）调休上班，2/15（周一）恢复交易。节前最后交易日为2/4。愿节后开门红。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
@@ -394,6 +602,22 @@
    "loc": "国家统计局",
    "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "457da33fffd290cd@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7f66291364e644ce2b2d813e7fd60021",
+  "snapshot": {
+   "uid": "457da33fffd290cd@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-02-11T00:00:00",
+   "end": "2027-02-12T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -442,6 +666,22 @@
    "loc": "美国",
    "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "dca0ac2189bfed35@calendar.local": {
+  "seq": 0,
+  "fingerprint": "55a52c51ba3bcebfb0e8c2c920a7e8af",
+  "snapshot": {
+   "uid": "dca0ac2189bfed35@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-02-18T00:00:00",
+   "end": "2027-02-19T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -511,6 +751,22 @@
   },
   "cancelled_at": null
  },
+ "bf184f6ae55bd30b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d48d4885d5fff1b55a26a5835697e0ce",
+  "snapshot": {
+   "uid": "bf184f6ae55bd30b@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-02-25T00:00:00",
+   "end": "2027-02-26T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "a8af1bcef0261737@calendar.local": {
   "seq": 0,
   "fingerprint": "693a1d1f2f0308bca5dd3091949954de",
@@ -543,6 +799,22 @@
   },
   "cancelled_at": null
  },
+ "977c27deb5407ecb@calendar.local": {
+  "seq": 0,
+  "fingerprint": "809148f844cb5fab66ea247291293142",
+  "snapshot": {
+   "uid": "977c27deb5407ecb@calendar.local",
+   "title": "创业板/科创板 业绩快报或年报截止",
+   "start": "2027-02-28T00:00:00",
+   "end": "2027-03-01T00:00:00",
+   "loc": "",
+   "desc": "创业板、科创板公司须披露业绩快报或正式年报（强制披露）。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "1530ef436eae01fb@calendar.local": {
   "seq": 0,
   "fingerprint": "145bf4f6b230f2e3486f01e14f4c1389",
@@ -554,6 +826,22 @@
    "loc": "巴塞罗那",
    "desc": "通常3月初，5G-A/6G、AI终端、网络设备新品。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "62db32e458485f50@calendar.local": {
+  "seq": 0,
+  "fingerprint": "42fda5b8098947fb4e2eb397fb54cf10",
+  "snapshot": {
+   "uid": "62db32e458485f50@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-03-04T00:00:00",
+   "end": "2027-03-05T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -623,6 +911,22 @@
   },
   "cancelled_at": null
  },
+ "45103628ea6972c3@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1a442ac3f4f0e7f818b9f817ac682726",
+  "snapshot": {
+   "uid": "45103628ea6972c3@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-03-11T00:00:00",
+   "end": "2027-03-12T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "7d6cb831560ad226@calendar.local": {
   "seq": 0,
   "fingerprint": "944fde855af7f98e3bdd068672a53f04",
@@ -682,6 +986,22 @@
    "loc": "圣何塞",
    "desc": "展期 3/17-3/20。英伟达年度技术大会，新一代GPU/架构发布，算力链最强催化。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "9f9473cad5df1382@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7e95289fba032ab8266991cde6ef727a",
+  "snapshot": {
+   "uid": "9f9473cad5df1382@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-03-18T00:00:00",
+   "end": "2027-03-19T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -799,6 +1119,22 @@
   },
   "cancelled_at": null
  },
+ "e0fcd9cfa1f17198@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2bd61efb7cb9269ff6ac4bf53495d2a5",
+  "snapshot": {
+   "uid": "e0fcd9cfa1f17198@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-03-25T00:00:00",
+   "end": "2027-03-26T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "c157de7e9196937a@calendar.local": {
   "seq": 0,
   "fingerprint": "a0b43f3fca09b07b3d0c53e6f031e60f",
@@ -810,6 +1146,22 @@
    "loc": "海南博鳌",
    "desc": "通常3月底，区域合作与开放政策。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "3c8c20551fe5df04@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a52bbed7febfb7bc00ebabe7ca5e3230",
+  "snapshot": {
+   "uid": "3c8c20551fe5df04@calendar.local",
+   "title": "季末资金面收紧（一季度末）",
+   "start": "2027-03-31T00:00:00",
+   "end": "2027-04-01T00:00:00",
+   "loc": "",
+   "desc": "银行MPA考核+跨季资金需求，逆回购利率常走高，高估值成长股承压。12月末还叠加公募年度排名收官。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -831,6 +1183,54 @@
   },
   "cancelled_at": null
  },
+ "8fc23d1d0a64a05d@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ce9ad1fb673690e6ca16aeea2e695956",
+  "snapshot": {
+   "uid": "8fc23d1d0a64a05d@calendar.local",
+   "title": "清明前倒数第2个交易日",
+   "start": "2027-04-01T00:00:00",
+   "end": "2027-04-02T00:00:00",
+   "loc": "",
+   "desc": "长假前资金撤离窗口，成交常缩量、高位题材股易回落。打算持币过节的，一般在这两天减仓。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "dcdaf3d784ea9507@calendar.local": {
+  "seq": 0,
+  "fingerprint": "90970335984b8e10f42d65b29e2c9c32",
+  "snapshot": {
+   "uid": "dcdaf3d784ea9507@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-04-01T00:00:00",
+   "end": "2027-04-02T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f03c5ff10589cea8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2968039406c52a926998b21ca2a1074f",
+  "snapshot": {
+   "uid": "f03c5ff10589cea8@calendar.local",
+   "title": "清明前倒数第1个交易日（节前最后一日）",
+   "start": "2027-04-02T00:00:00",
+   "end": "2027-04-03T00:00:00",
+   "loc": "",
+   "desc": "节前最后交易日。融资盘降杠杆、机构降仓，尾盘常见资金撤离；「节前资金流出」是民间经验，不是必然。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "a97f5d97862d1f11@calendar.local": {
   "seq": 0,
   "fingerprint": "37a92a260165183c208b846485a1aad8",
@@ -847,16 +1247,32 @@
   },
   "cancelled_at": null
  },
- "79d86957d2288c00@calendar.local": {
+ "da53eb46a3a08838@calendar.local": {
   "seq": 0,
-  "fingerprint": "aa6b9c0e46b782d3405c515502d0e422",
+  "fingerprint": "41d2baa115e5693ec05f491ca46fbba7",
   "snapshot": {
-   "uid": "79d86957d2288c00@calendar.local",
-   "title": "清明休市（4/3-4/5）",
+   "uid": "da53eb46a3a08838@calendar.local",
+   "title": "清明休市（4/3-4/5）· 节后红盘，稳稳向前",
    "start": "2027-04-03T00:00:00",
    "end": "2027-04-06T00:00:00",
    "loc": "",
    "desc": "A股休市3天，4/6（周二）恢复交易。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6bb40a74bd0b7a35@calendar.local": {
+  "seq": 0,
+  "fingerprint": "083773fea135bff28d420c55f558a04c",
+  "snapshot": {
+   "uid": "6bb40a74bd0b7a35@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-04-08T00:00:00",
+   "end": "2027-04-09T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
@@ -874,6 +1290,22 @@
    "loc": "国家统计局",
    "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "2aacfffb12acc38f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a2c5ff2e854d7899a1e0e8eb03d70896",
+  "snapshot": {
+   "uid": "2aacfffb12acc38f@calendar.local",
+   "title": "创业板 一季报预告截止",
+   "start": "2027-04-10T00:00:00",
+   "end": "2027-04-11T00:00:00",
+   "loc": "",
+   "desc": "创业板一季报业绩预告（强制披露）。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -906,6 +1338,38 @@
    "loc": "美国",
    "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c919082a32d6496c@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d5be1b6b2292688badca5c94ea9c232a",
+  "snapshot": {
+   "uid": "c919082a32d6496c@calendar.local",
+   "title": "深市主板/中小板 一季报预告截止",
+   "start": "2027-04-15T00:00:00",
+   "end": "2027-04-16T00:00:00",
+   "loc": "",
+   "desc": "深市主板、中小板一季报预告（有条件强制披露）。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "24727203050e814e@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b82511016ce21346da03d297e6463ea4",
+  "snapshot": {
+   "uid": "24727203050e814e@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-04-15T00:00:00",
+   "end": "2027-04-16T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -991,6 +1455,22 @@
   },
   "cancelled_at": null
  },
+ "c1804ce638dafbf5@calendar.local": {
+  "seq": 0,
+  "fingerprint": "6535072fa99270cba0e33969761f0782",
+  "snapshot": {
+   "uid": "c1804ce638dafbf5@calendar.local",
+   "title": "年报/一季报地雷期（4/20-4/30）",
+   "start": "2027-04-20T00:00:00",
+   "end": "2027-05-01T00:00:00",
+   "loc": "",
+   "desc": "披露最后十天，业绩暴雷、商誉减值、审计意见集中出现，小心高位补跌。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "2c3b496c69b7dbd5@calendar.local": {
   "seq": 0,
   "fingerprint": "a896de60d93db3670d128883112e31ea",
@@ -1018,6 +1498,22 @@
    "loc": "美国",
    "desc": "财报电话会常更新 Optimus 量产节奏，A股机器人链最强催化之一。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "f55dd9aad602ec1f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "0f73aacb3e23129de28db8fb44d329a8",
+  "snapshot": {
+   "uid": "f55dd9aad602ec1f@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-04-22T00:00:00",
+   "end": "2027-04-23T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1071,16 +1567,64 @@
   },
   "cancelled_at": null
  },
- "f31514b6d172e626@calendar.local": {
+ "210991fc4bdf65a4@calendar.local": {
   "seq": 0,
-  "fingerprint": "b23d4fb6926489348c43c67e317eac20",
+  "fingerprint": "761986e935ddb65bfb9b2505a91c8d72",
   "snapshot": {
-   "uid": "f31514b6d172e626@calendar.local",
-   "title": "年报 + 一季报披露截止",
+   "uid": "210991fc4bdf65a4@calendar.local",
+   "title": "劳动节前倒数第2个交易日",
+   "start": "2027-04-29T00:00:00",
+   "end": "2027-04-30T00:00:00",
+   "loc": "",
+   "desc": "长假前资金撤离窗口，成交常缩量、高位题材股易回落。打算持币过节的，一般在这两天减仓。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "8f3d3da5b3af7e26@calendar.local": {
+  "seq": 0,
+  "fingerprint": "471ff411537f51fce1aabf153c56d12f",
+  "snapshot": {
+   "uid": "8f3d3da5b3af7e26@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-04-29T00:00:00",
+   "end": "2027-04-30T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a90812183ce08977@calendar.local": {
+  "seq": 0,
+  "fingerprint": "3efb25e3c1efae854497ceb50f8db731",
+  "snapshot": {
+   "uid": "a90812183ce08977@calendar.local",
+   "title": "劳动节前倒数第1个交易日（节前最后一日）",
    "start": "2027-04-30T00:00:00",
    "end": "2027-05-01T00:00:00",
    "loc": "",
-   "desc": "4月30日前必须披露完年报和一季报，最后一周雷最集中。",
+   "desc": "节前最后交易日。融资盘降杠杆、机构降仓，尾盘常见资金撤离；「节前资金流出」是民间经验，不是必然。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c64be6a37b3ca0e7@calendar.local": {
+  "seq": 0,
+  "fingerprint": "2d58c762842ebffa6a73e640e7b62d68",
+  "snapshot": {
+   "uid": "c64be6a37b3ca0e7@calendar.local",
+   "title": "年报 + 一季报披露截止（所有板块）",
+   "start": "2027-04-30T00:00:00",
+   "end": "2027-05-01T00:00:00",
+   "loc": "",
+   "desc": "4月30日前必须披露完年报和一季报，最后一周雷最集中，也是全年最大的一次业绩验证。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
@@ -1103,16 +1647,64 @@
   },
   "cancelled_at": null
  },
- "3aa4981a866153ae@calendar.local": {
+ "a0c290a912db2d64@calendar.local": {
   "seq": 0,
-  "fingerprint": "94cc8e2e2dbc934320645ffef2534cd0",
+  "fingerprint": "2b6317305e9339e044e51286753baa95",
   "snapshot": {
-   "uid": "3aa4981a866153ae@calendar.local",
-   "title": "劳动节休市（5/1-5/5）",
+   "uid": "a0c290a912db2d64@calendar.local",
+   "title": "业绩真空期（5/1-6/30）",
+   "start": "2027-05-01T00:00:00",
+   "end": "2027-07-01T00:00:00",
+   "loc": "",
+   "desc": "年报一季报出完、中报预告未至，缺业绩催化，行情多由政策与题材驱动，波动放大。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "cba4107880a2c2b9@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a961c994fe6578d6b099882e08f5b932",
+  "snapshot": {
+   "uid": "cba4107880a2c2b9@calendar.local",
+   "title": "劳动节休市（5/1-5/5）· 五月开门红，红盘连连",
    "start": "2027-05-01T00:00:00",
    "end": "2027-05-06T00:00:00",
    "loc": "",
-   "desc": "A股休市5天，5/6（周四）恢复交易。",
+   "desc": "A股休市5天，5/6（周四）恢复交易。注意5月是业绩真空期起点。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "320c1dab23972726@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1f4512902c18353e2716a95a1093f2b7",
+  "snapshot": {
+   "uid": "320c1dab23972726@calendar.local",
+   "title": "「五穷六绝七翻身」开端 · 5月首个交易日",
+   "start": "2027-05-06T00:00:00",
+   "end": "2027-05-07T00:00:00",
+   "loc": "",
+   "desc": "源自港股与华尔街 Sell in May：5-6月业绩真空+机构调仓，7月中报预期落地后常回暖。是季节性经验，不是规律。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "17b66e010237cf1c@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f20b0a1d6181dac72280af20688ba7c2",
+  "snapshot": {
+   "uid": "17b66e010237cf1c@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-05-06T00:00:00",
+   "end": "2027-05-07T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
@@ -1167,6 +1759,22 @@
   },
   "cancelled_at": null
  },
+ "85bb1c43c387071e@calendar.local": {
+  "seq": 0,
+  "fingerprint": "351d2413a0ccb1e54827d6f4922bf366",
+  "snapshot": {
+   "uid": "85bb1c43c387071e@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-05-13T00:00:00",
+   "end": "2027-05-14T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "f0aa74d4163f4db7@calendar.local": {
   "seq": 0,
   "fingerprint": "3ae76bd1b8554789e0ae7e8ce7c85067",
@@ -1194,6 +1802,22 @@
    "loc": "山景城",
    "desc": "Gemini 与 TPU 进展，影响算力叙事。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "a50abd64cc34f901@calendar.local": {
+  "seq": 0,
+  "fingerprint": "0cd59206ac3e4f4577770830c6ee4fc6",
+  "snapshot": {
+   "uid": "a50abd64cc34f901@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-05-20T00:00:00",
+   "end": "2027-05-21T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1279,6 +1903,22 @@
   },
   "cancelled_at": null
  },
+ "3b1e8026b3069173@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7c7659e40282bd248b66cf89dd7361b2",
+  "snapshot": {
+   "uid": "3b1e8026b3069173@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-05-27T00:00:00",
+   "end": "2027-05-28T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "b828fa2f8d5510ef@calendar.local": {
   "seq": 0,
   "fingerprint": "c23216d3bd9cc405e92b893232c3c0d5",
@@ -1306,6 +1946,22 @@
    "loc": "MSCI",
    "desc": "5月末收盘生效。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "06badc55de9dcaaa@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ee69e13adead2e7a83fb0b6601f8cea6",
+  "snapshot": {
+   "uid": "06badc55de9dcaaa@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-06-03T00:00:00",
+   "end": "2027-06-04T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1343,6 +1999,22 @@
   },
   "cancelled_at": null
  },
+ "93a26f80cec29785@calendar.local": {
+  "seq": 0,
+  "fingerprint": "e0d78409e459a91d73f69cdbf9ac310f",
+  "snapshot": {
+   "uid": "93a26f80cec29785@calendar.local",
+   "title": "端午前倒数第2个交易日",
+   "start": "2027-06-07T00:00:00",
+   "end": "2027-06-08T00:00:00",
+   "loc": "",
+   "desc": "长假前资金撤离窗口，成交常缩量、高位题材股易回落。打算持币过节的，一般在这两天减仓。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "d260160d108b926b@calendar.local": {
   "seq": 0,
   "fingerprint": "f0035ccfa5e043929d4554d3851bd579",
@@ -1359,12 +2031,28 @@
   },
   "cancelled_at": null
  },
- "a21e1c6e1f4bfee7@calendar.local": {
+ "584faff02e58ef52@calendar.local": {
   "seq": 0,
-  "fingerprint": "a514c390db92340dd3aab6b9977bc69c",
+  "fingerprint": "98932ced09e8b8762ed73e4abc177412",
   "snapshot": {
-   "uid": "a21e1c6e1f4bfee7@calendar.local",
-   "title": "端午休市（6/9）",
+   "uid": "584faff02e58ef52@calendar.local",
+   "title": "端午前倒数第1个交易日（节前最后一日）",
+   "start": "2027-06-08T00:00:00",
+   "end": "2027-06-09T00:00:00",
+   "loc": "",
+   "desc": "节前最后交易日。融资盘降杠杆、机构降仓，尾盘常见资金撤离；「节前资金流出」是民间经验，不是必然。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "db23d8ceafce2d83@calendar.local": {
+  "seq": 0,
+  "fingerprint": "373feaa6c978829ab946cc413b19aaed",
+  "snapshot": {
+   "uid": "db23d8ceafce2d83@calendar.local",
+   "title": "端午休市（6/9）· 粽（中）有所得，节后大涨",
    "start": "2027-06-09T00:00:00",
    "end": "2027-06-10T00:00:00",
    "loc": "",
@@ -1423,6 +2111,22 @@
   },
   "cancelled_at": null
  },
+ "67f77a5fd4b79dc5@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b0035eb24abd5070ed77ae75fa9417a4",
+  "snapshot": {
+   "uid": "67f77a5fd4b79dc5@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-06-10T00:00:00",
+   "end": "2027-06-11T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "d554f91e5d46cadd@calendar.local": {
   "seq": 0,
   "fingerprint": "84a8ab860b21fa8a7bdb795b2fa1031e",
@@ -1466,6 +2170,22 @@
    "loc": "美国",
    "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "04a90d836e718f57@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ee650de2b1dfc5094683c48fb4801ec8",
+  "snapshot": {
+   "uid": "04a90d836e718f57@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-06-17T00:00:00",
+   "end": "2027-06-18T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1551,6 +2271,38 @@
   },
   "cancelled_at": null
  },
+ "0dc1f0789bd55ad6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "875c360a78cc1c9a6abd11e4d615b48b",
+  "snapshot": {
+   "uid": "0dc1f0789bd55ad6@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-06-24T00:00:00",
+   "end": "2027-06-25T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ac49850d594d8b0d@calendar.local": {
+  "seq": 0,
+  "fingerprint": "5c95806175a48a552eb441b3b126afc0",
+  "snapshot": {
+   "uid": "ac49850d594d8b0d@calendar.local",
+   "title": "季末资金面收紧（二季度末）",
+   "start": "2027-06-30T00:00:00",
+   "end": "2027-07-01T00:00:00",
+   "loc": "",
+   "desc": "银行MPA考核+跨季资金需求，逆回购利率常走高，高估值成长股承压。12月末还叠加公募年度排名收官。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "7dcdc834004077e1@calendar.local": {
   "seq": 0,
   "fingerprint": "611fce9db586550975a389d51c190107",
@@ -1562,6 +2314,22 @@
    "loc": "国家统计局",
    "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "628a60245eabac06@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f3ef7b2a5fdc20e7fc279b18a0629002",
+  "snapshot": {
+   "uid": "628a60245eabac06@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-07-01T00:00:00",
+   "end": "2027-07-02T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1594,6 +2362,22 @@
    "loc": "美国",
    "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "582fe39ba1414fd1@calendar.local": {
+  "seq": 0,
+  "fingerprint": "31e37c565ae95bdc393e27f67ae3e7d6",
+  "snapshot": {
+   "uid": "582fe39ba1414fd1@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-07-08T00:00:00",
+   "end": "2027-07-09T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1642,6 +2426,38 @@
    "loc": "美国",
    "desc": "通常每月10-15日21:30公布，是美联储决策关键依据。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "138c4d851d8a0fec@calendar.local": {
+  "seq": 0,
+  "fingerprint": "bf4827b26070f63e2084db70461b7ded",
+  "snapshot": {
+   "uid": "138c4d851d8a0fec@calendar.local",
+   "title": "深市主板/中小板 中报预告截止",
+   "start": "2027-07-15T00:00:00",
+   "end": "2027-07-16T00:00:00",
+   "loc": "",
+   "desc": "中报业绩预告（有条件强制披露），创业板同期为强制披露。7月中下旬中报行情启动。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "08301d187cf1886e@calendar.local": {
+  "seq": 0,
+  "fingerprint": "41e9cff2dc6b6faf585aebdac11f8f0c",
+  "snapshot": {
+   "uid": "08301d187cf1886e@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-07-15T00:00:00",
+   "end": "2027-07-16T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1743,6 +2559,22 @@
   },
   "cancelled_at": null
  },
+ "2aea4055c61fbe4f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "8f00808b062b085c33e8ded24c4e8098",
+  "snapshot": {
+   "uid": "2aea4055c61fbe4f@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-07-22T00:00:00",
+   "end": "2027-07-23T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "c525253706bfe496@calendar.local": {
   "seq": 0,
   "fingerprint": "0e9b4b2de56824fd1bbe5a9c9fc6f448",
@@ -1823,6 +2655,22 @@
   },
   "cancelled_at": null
  },
+ "30467133816c79c6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a4139c71578383f317a61b06f91abb6c",
+  "snapshot": {
+   "uid": "30467133816c79c6@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-07-29T00:00:00",
+   "end": "2027-07-30T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "26e255c946baf954@calendar.local": {
   "seq": 0,
   "fingerprint": "8220712860a3c56be23f53b0a0daeb92",
@@ -1834,6 +2682,22 @@
    "loc": "国家统计局",
    "desc": "月末9:30发布，遇周末提前。50为荣枯线。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "4a58f759677003e5@calendar.local": {
+  "seq": 0,
+  "fingerprint": "0af85a1025097f8939c5836f74232b0e",
+  "snapshot": {
+   "uid": "4a58f759677003e5@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-08-05T00:00:00",
+   "end": "2027-08-06T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1866,6 +2730,22 @@
    "loc": "国家统计局",
    "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "e98d74879a3ac1e7@calendar.local": {
+  "seq": 0,
+  "fingerprint": "22365d2dfba9bd986d00a10dbe136c79",
+  "snapshot": {
+   "uid": "e98d74879a3ac1e7@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-08-12T00:00:00",
+   "end": "2027-08-13T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -1935,6 +2815,22 @@
   },
   "cancelled_at": null
  },
+ "1fd317b0cab39035@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1af7770084d583b7d0f4a0e6a6656bc3",
+  "snapshot": {
+   "uid": "1fd317b0cab39035@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-08-19T00:00:00",
+   "end": "2027-08-20T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "1d9f9d7685e0a49b@calendar.local": {
   "seq": 0,
   "fingerprint": "5e86a3bf4fbcefc29538c8cc624ba767",
@@ -1946,6 +2842,22 @@
    "loc": "待定",
    "desc": "算力基础设施政策与调度平台进展，东数西算节点动态。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "17004f7cf6f38e7c@calendar.local": {
+  "seq": 0,
+  "fingerprint": "895b48dea646c35a075f8721b198692f",
+  "snapshot": {
+   "uid": "17004f7cf6f38e7c@calendar.local",
+   "title": "中报地雷期（8/20-8/31）",
+   "start": "2027-08-20T00:00:00",
+   "end": "2027-09-01T00:00:00",
+   "loc": "",
+   "desc": "中报披露最后十天，业绩不及预期个股集中杀跌。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -2031,12 +2943,28 @@
   },
   "cancelled_at": null
  },
- "971cc5b911998261@calendar.local": {
+ "c6159732267c3972@calendar.local": {
   "seq": 0,
-  "fingerprint": "968ab07eefb6a4b423689add97111c6c",
+  "fingerprint": "588b3bce9ba3d142c42a37c8b7d134af",
   "snapshot": {
-   "uid": "971cc5b911998261@calendar.local",
-   "title": "半年报披露截止",
+   "uid": "c6159732267c3972@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-08-26T00:00:00",
+   "end": "2027-08-27T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "76688eb48329b5c8@calendar.local": {
+  "seq": 0,
+  "fingerprint": "32864121083cc76e5b76841590e58a2b",
+  "snapshot": {
+   "uid": "76688eb48329b5c8@calendar.local",
+   "title": "半年报（中报）披露截止（所有板块）",
    "start": "2027-08-31T00:00:00",
    "end": "2027-09-01T00:00:00",
    "loc": "",
@@ -2074,6 +3002,22 @@
    "loc": "MSCI",
    "desc": "8月末收盘生效。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "41d82f2a2daf11e6@calendar.local": {
+  "seq": 0,
+  "fingerprint": "0e0abe2f0c50a2fef70da5ee3905fc20",
+  "snapshot": {
+   "uid": "41d82f2a2daf11e6@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-09-02T00:00:00",
+   "end": "2027-09-03T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -2143,6 +3087,22 @@
   },
   "cancelled_at": null
  },
+ "fa79fe125aa624a7@calendar.local": {
+  "seq": 0,
+  "fingerprint": "6cc10a61bfc68b69ecdd32a26d9a9ae8",
+  "snapshot": {
+   "uid": "fa79fe125aa624a7@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-09-09T00:00:00",
+   "end": "2027-09-10T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "9503d420e83aec56@calendar.local": {
   "seq": 0,
   "fingerprint": "d85317bde90230e13d8aa7a92bbfe99c",
@@ -2170,6 +3130,22 @@
    "loc": "库比蒂诺",
    "desc": "通常9月上旬，iPhone新机发布，消费电子产业链催化。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "bb531abad63363ca@calendar.local": {
+  "seq": 0,
+  "fingerprint": "e97fea2537d6815ff6e59678d468fa3d",
+  "snapshot": {
+   "uid": "bb531abad63363ca@calendar.local",
+   "title": "中秋前倒数第2个交易日",
+   "start": "2027-09-13T00:00:00",
+   "end": "2027-09-14T00:00:00",
+   "loc": "",
+   "desc": "长假前资金撤离窗口，成交常缩量、高位题材股易回落。打算持币过节的，一般在这两天减仓。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -2207,12 +3183,28 @@
   },
   "cancelled_at": null
  },
- "6ea3ee4c7a4b8989@calendar.local": {
+ "d04e1ccf8a341f45@calendar.local": {
   "seq": 0,
-  "fingerprint": "f600b3eb584aad76d9db1c5bdd72ea06",
+  "fingerprint": "404a03a16a94c2f72cee421cd1181126",
   "snapshot": {
-   "uid": "6ea3ee4c7a4b8989@calendar.local",
-   "title": "中秋休市（9/15）",
+   "uid": "d04e1ccf8a341f45@calendar.local",
+   "title": "中秋前倒数第1个交易日（节前最后一日）",
+   "start": "2027-09-14T00:00:00",
+   "end": "2027-09-15T00:00:00",
+   "loc": "",
+   "desc": "节前最后交易日。融资盘降杠杆、机构降仓，尾盘常见资金撤离；「节前资金流出」是民间经验，不是必然。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ae5b7af047b8f337@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ce466e6f6863e009a974517fbc6bfc5b",
+  "snapshot": {
+   "uid": "ae5b7af047b8f337@calendar.local",
+   "title": "中秋休市（9/15）· 月圆人圆，账户更圆",
    "start": "2027-09-15T00:00:00",
    "end": "2027-09-16T00:00:00",
    "loc": "",
@@ -2250,6 +3242,22 @@
    "loc": "上海",
    "desc": "晶圆制造与设备材料专题会，关注国产化率进展。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "7f7e6f4b33263b19@calendar.local": {
+  "seq": 0,
+  "fingerprint": "f67c53212bb68bbf518ca9b29ff77e91",
+  "snapshot": {
+   "uid": "7f7e6f4b33263b19@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-09-16T00:00:00",
+   "end": "2027-09-17T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -2303,6 +3311,86 @@
   },
   "cancelled_at": null
  },
+ "66a6e72ef23e8be0@calendar.local": {
+  "seq": 0,
+  "fingerprint": "43c600436c2e7c8f53b89276430b0048",
+  "snapshot": {
+   "uid": "66a6e72ef23e8be0@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-09-23T00:00:00",
+   "end": "2027-09-24T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "d9c6af2e389ce11a@calendar.local": {
+  "seq": 0,
+  "fingerprint": "da53c140519c8943a7571f92cd857234",
+  "snapshot": {
+   "uid": "d9c6af2e389ce11a@calendar.local",
+   "title": "国庆前倒数第2个交易日",
+   "start": "2027-09-29T00:00:00",
+   "end": "2027-09-30T00:00:00",
+   "loc": "",
+   "desc": "长假前资金撤离窗口，成交常缩量、高位题材股易回落。打算持币过节的，一般在这两天减仓。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6faa78ee624bcd59@calendar.local": {
+  "seq": 0,
+  "fingerprint": "4d6e7f02e9ce3b4b0549c1096fab478c",
+  "snapshot": {
+   "uid": "6faa78ee624bcd59@calendar.local",
+   "title": "国庆前倒数第1个交易日（节前最后一日）",
+   "start": "2027-09-30T00:00:00",
+   "end": "2027-10-01T00:00:00",
+   "loc": "",
+   "desc": "节前最后交易日。融资盘降杠杆、机构降仓，尾盘常见资金撤离；「节前资金流出」是民间经验，不是必然。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "4132b06e476a0457@calendar.local": {
+  "seq": 0,
+  "fingerprint": "0dacee48a4e84cf442273e60413d8938",
+  "snapshot": {
+   "uid": "4132b06e476a0457@calendar.local",
+   "title": "季末资金面收紧（三季度末）",
+   "start": "2027-09-30T00:00:00",
+   "end": "2027-10-01T00:00:00",
+   "loc": "",
+   "desc": "银行MPA考核+跨季资金需求，逆回购利率常走高，高估值成长股承压。12月末还叠加公募年度排名收官。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "21b29d00138bda6c@calendar.local": {
+  "seq": 0,
+  "fingerprint": "635cb5d6f98dc1713064f74bc91233f8",
+  "snapshot": {
+   "uid": "21b29d00138bda6c@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-09-30T00:00:00",
+   "end": "2027-10-01T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "310543d9fbdf933b@calendar.local": {
   "seq": 0,
   "fingerprint": "e3c75282706009020bf329f93379df7d",
@@ -2319,16 +3407,16 @@
   },
   "cancelled_at": null
  },
- "790bcc84267b4d4e@calendar.local": {
+ "509cd57b8ae7fb30@calendar.local": {
   "seq": 0,
-  "fingerprint": "7c5675263532a8bcf7f50dd880fa2172",
+  "fingerprint": "e405ec1ac57ab19b62e043f4bee58cd7",
   "snapshot": {
-   "uid": "790bcc84267b4d4e@calendar.local",
-   "title": "国庆休市（10/1-10/7）",
+   "uid": "509cd57b8ae7fb30@calendar.local",
+   "title": "国庆休市（10/1-10/7）· 金秋红十月，节后开门红",
    "start": "2027-10-01T00:00:00",
    "end": "2027-10-08T00:00:00",
    "loc": "",
-   "desc": "A股休市7天，10/8（周五）恢复交易。",
+   "desc": "A股休市7天，10/8（周五）恢复交易。10月是三季报披露月，节后注意业绩分化。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
@@ -2346,6 +3434,22 @@
    "loc": "美国",
    "desc": "每月第一个周五21:30（夏令时20:30），影响美元、美债、全球风险偏好。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "355cc37211c2a56f@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1c1687eb6785b56f2463fac85a8d9acc",
+  "snapshot": {
+   "uid": "355cc37211c2a56f@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-10-07T00:00:00",
+   "end": "2027-10-08T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -2399,6 +3503,22 @@
   },
   "cancelled_at": null
  },
+ "b1772e9e53fb75d5@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a798cfedfd9e255d314e2edf7f8a0ea1",
+  "snapshot": {
+   "uid": "b1772e9e53fb75d5@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-10-14T00:00:00",
+   "end": "2027-10-15T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "1b3e1e64f9429a8b@calendar.local": {
   "seq": 0,
   "fingerprint": "a52692c27def7807bbc0b5c2df9fccff",
@@ -2410,6 +3530,22 @@
    "loc": "台北",
    "desc": "全球半导体景气度最直接的验证，关注先进制程与AI需求指引。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "cc4d88b157087432@calendar.local": {
+  "seq": 0,
+  "fingerprint": "188e1ddd5a025d6cd7c81ca7ab574f63",
+  "snapshot": {
+   "uid": "cc4d88b157087432@calendar.local",
+   "title": "深市主板/中小板 三季报预告截止",
+   "start": "2027-10-15T00:00:00",
+   "end": "2027-10-16T00:00:00",
+   "loc": "",
+   "desc": "三季报业绩预告（有条件强制披露）。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -2479,6 +3615,22 @@
   },
   "cancelled_at": null
  },
+ "97ce3f414a7b5845@calendar.local": {
+  "seq": 0,
+  "fingerprint": "13767dc2fb8b7c6be59d0e62c46bc54b",
+  "snapshot": {
+   "uid": "97ce3f414a7b5845@calendar.local",
+   "title": "三季报地雷期（10/20-10/31）",
+   "start": "2027-10-20T00:00:00",
+   "end": "2027-11-01T00:00:00",
+   "loc": "",
+   "desc": "三季报披露最后十天，全年业绩预期在此修正。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "153733ac58b96414@calendar.local": {
   "seq": 0,
   "fingerprint": "3a3a64594efb3b22530cf1d0a93a8d4a",
@@ -2527,6 +3679,22 @@
   },
   "cancelled_at": null
  },
+ "f3cd535b6ce5b409@calendar.local": {
+  "seq": 0,
+  "fingerprint": "36f913ab0c98366035297faa84c6741c",
+  "snapshot": {
+   "uid": "f3cd535b6ce5b409@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-10-21T00:00:00",
+   "end": "2027-10-22T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "daec7ed54111853d@calendar.local": {
   "seq": 0,
   "fingerprint": "f72c06936a7e01e42b188b202a58d828",
@@ -2559,6 +3727,22 @@
   },
   "cancelled_at": null
  },
+ "25a474f85066d9f0@calendar.local": {
+  "seq": 0,
+  "fingerprint": "d95d67eb8eef7e7b7ac6d9af049f000d",
+  "snapshot": {
+   "uid": "25a474f85066d9f0@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-10-28T00:00:00",
+   "end": "2027-10-29T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "1c3224e22cbd3a38@calendar.local": {
   "seq": 0,
   "fingerprint": "72b6e7fbb9724f25ff2873c89b7bb12a",
@@ -2575,16 +3759,48 @@
   },
   "cancelled_at": null
  },
- "2e305ff233f6d55d@calendar.local": {
+ "d6197e77ad350820@calendar.local": {
   "seq": 0,
-  "fingerprint": "5cfe0ef786a8e8a3438b520c35ddb517",
+  "fingerprint": "463601bb15a089c183eca07c3629333f",
   "snapshot": {
-   "uid": "2e305ff233f6d55d@calendar.local",
-   "title": "三季报披露截止",
+   "uid": "d6197e77ad350820@calendar.local",
+   "title": "三季报披露截止（所有板块）",
    "start": "2027-10-31T00:00:00",
    "end": "2027-11-01T00:00:00",
    "loc": "",
    "desc": "10月31日前披露完三季报。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "c23763d9ede45da4@calendar.local": {
+  "seq": 0,
+  "fingerprint": "230362dc45a0bc1827ccd21dbe227651",
+  "snapshot": {
+   "uid": "c23763d9ede45da4@calendar.local",
+   "title": "业绩真空期（11/1-12/31）",
+   "start": "2027-11-01T00:00:00",
+   "end": "2028-01-01T00:00:00",
+   "loc": "",
+   "desc": "三季报出完到年报预告前，同样缺业绩验证，题材与政策预期主导。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "d5bff2daf517dd48@calendar.local": {
+  "seq": 0,
+  "fingerprint": "b1594abb3636595546b41c3dbda1ac46",
+  "snapshot": {
+   "uid": "d5bff2daf517dd48@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-11-04T00:00:00",
+   "end": "2027-11-05T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
    "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
@@ -2650,6 +3866,22 @@
    "loc": "国家统计局",
    "desc": "通常9-10日发布上月CPI/PPI，遇周末顺延。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6ad9d6b475940610@calendar.local": {
+  "seq": 0,
+  "fingerprint": "3f2f1f0c87b601fc776c4ef8071c5f4e",
+  "snapshot": {
+   "uid": "6ad9d6b475940610@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-11-11T00:00:00",
+   "end": "2027-11-12T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -2735,6 +3967,22 @@
   },
   "cancelled_at": null
  },
+ "29a64eabcd2e2285@calendar.local": {
+  "seq": 0,
+  "fingerprint": "902c8f73f57bca286ecb29a015a2bfc6",
+  "snapshot": {
+   "uid": "29a64eabcd2e2285@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-11-18T00:00:00",
+   "end": "2027-11-19T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "3a4f84fcb9ca4da1@calendar.local": {
   "seq": 0,
   "fingerprint": "634c4c9fd064ee6328a383856e1de1a8",
@@ -2799,6 +4047,22 @@
   },
   "cancelled_at": null
  },
+ "f630e81817214799@calendar.local": {
+  "seq": 0,
+  "fingerprint": "a634f3b54b021eb28393a77a032525a3",
+  "snapshot": {
+   "uid": "f630e81817214799@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-11-25T00:00:00",
+   "end": "2027-11-26T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "c5d6f988ce7f526e@calendar.local": {
   "seq": 0,
   "fingerprint": "f287f3b65bd1471b0ee19340f5a2c795",
@@ -2847,6 +4111,22 @@
   },
   "cancelled_at": null
  },
+ "c9882cfb897c5e2b@calendar.local": {
+  "seq": 0,
+  "fingerprint": "90e01da57c4d2a1f86e42e7863421b2a",
+  "snapshot": {
+   "uid": "c9882cfb897c5e2b@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-12-02T00:00:00",
+   "end": "2027-12-03T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "51d2d49770e24290@calendar.local": {
   "seq": 0,
   "fingerprint": "63d0fa867028d48d7b81f7e33c1c6c2e",
@@ -2890,6 +4170,22 @@
    "loc": "北京",
    "desc": "12月初政治局会议为中央经济工作会议定调。（日期为预计）",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "dc8fd51572f2c232@calendar.local": {
+  "seq": 0,
+  "fingerprint": "1c944f9f0341b685c546cdfa9c6d2ade",
+  "snapshot": {
+   "uid": "dc8fd51572f2c232@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-12-09T00:00:00",
+   "end": "2027-12-10T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -2975,6 +4271,22 @@
   },
   "cancelled_at": null
  },
+ "da047bc6a12b0bca@calendar.local": {
+  "seq": 0,
+  "fingerprint": "218b08d5d842d5ceeb3c3458e56ebe47",
+  "snapshot": {
+   "uid": "da047bc6a12b0bca@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-12-16T00:00:00",
+   "end": "2027-12-17T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
  "6ab2c3ef957dcbcd@calendar.local": {
   "seq": 0,
   "fingerprint": "80ac6368125162f1a8d059bae8050c94",
@@ -2986,6 +4298,22 @@
    "loc": "中金所",
    "desc": "IF/IH/IC/IM当月合约最后交易日，尾盘常有异动。第三个周五。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "ab93154a5d065223@calendar.local": {
+  "seq": 0,
+  "fingerprint": "59e687a15325fc671d6c2bd7afd4fc58",
+  "snapshot": {
+   "uid": "ab93154a5d065223@calendar.local",
+   "title": "跨年资金面（12/20-12/31）",
+   "start": "2027-12-20T00:00:00",
+   "end": "2028-01-01T00:00:00",
+   "loc": "",
+   "desc": "年末银行考核、企业结算、机构锁定收益，流动性偏紧，小盘股易失血。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
@@ -3018,6 +4346,54 @@
    "loc": "上交所/深交所",
    "desc": "50/300/500/创业板ETF期权到期，第四个周三。",
    "allday": false,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "6b332714001f952c@calendar.local": {
+  "seq": 0,
+  "fingerprint": "fe00b7cc1b9132a67a9b7a39a85c320b",
+  "snapshot": {
+   "uid": "6b332714001f952c@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-12-23T00:00:00",
+   "end": "2027-12-24T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "1985482fda4059aa@calendar.local": {
+  "seq": 0,
+  "fingerprint": "7d3ef4027e20b8b6edaee253383bbd84",
+  "snapshot": {
+   "uid": "1985482fda4059aa@calendar.local",
+   "title": "黑色星期四",
+   "start": "2027-12-30T00:00:00",
+   "end": "2027-12-31T00:00:00",
+   "loc": "",
+   "desc": "A股民间说法：周四下跌概率偏高，多与周末前资金避险、交割周情绪有关。属心理提醒，不是统计规律，别当交易信号。",
+   "allday": true,
+   "status": "CONFIRMED",
+   "cancelled": false
+  },
+  "cancelled_at": null
+ },
+ "19ad8b4a39903369@calendar.local": {
+  "seq": 0,
+  "fingerprint": "ef5343dc959c1e5e6e5e4d68bffc3ccc",
+  "snapshot": {
+   "uid": "19ad8b4a39903369@calendar.local",
+   "title": "季末资金面收紧（四季度末）",
+   "start": "2027-12-31T00:00:00",
+   "end": "2028-01-01T00:00:00",
+   "loc": "",
+   "desc": "银行MPA考核+跨季资金需求，逆回购利率常走高，高估值成长股承压。12月末还叠加公募年度排名收官。",
+   "allday": true,
    "status": "CONFIRMED",
    "cancelled": false
   },
